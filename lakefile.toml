@@ -20,6 +20,7 @@ roots = [
   "ElevenA1DescentNumerator",
   "ElevenA1DescentPolynomial",
   "ElevenA1EtaEuler",
+  "ElevenA1EtaMellin",
   "ElevenA1FactorParity",
   "ElevenA1IntegerCoordinates",
   "ElevenA1IntegerRing",

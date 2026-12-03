@@ -1,56 +1,71 @@
-# 11a1の中心値が正であることをη積から示す
+# Why the central L-value of 11a1 is positive
 
-楕円曲線 `11a1` について、$L(E,1)$ は正です。導手11のモジュラー形式が持つ積表示を使うと、丸め誤差のない下界 $L(E,1)\ge(\pi/8)e^{-4\pi}$ を得られます。これは解析側の紙上の証明です。有理点群の階数0は、2降下からLeanで証明しました。 [11a1の曲線モデル](https://www.lmfdb.org/EllipticCurve/Q/11/a/2) · [代数的階数0のLean証明](ElevenA1Rank.lean)
+The classical eta product for the level-11 newform gives the exact bound $L(E,1)\ge(\pi/8)e^{-4\pi}>0$ for `11a1`. The analytic argument below uses the known newform identification. Lean independently proves algebraic rank zero by 2-descent. [Curve data](https://www.lmfdb.org/EllipticCurve/Q/11/a/2) · [Algebraic rank in Lean](ElevenA1Rank.lean)
 
-```mermaid
-flowchart LR
-    F["導手11の新形式 f"] --> Q["虚軸上で q = exp(−2πt)"]
-    Q --> B["1 ≤ t ≤ 2 で正の下界"]
-    B --> I["Mellin積分が正"]
-    I --> L["11a1 の L(E,1) が正"]
-```
+## 1. Evaluate the newform on the imaginary axis
 
-## 1. 新形式を虚軸で読む
+Martin and Ono give $f(z)=\eta(z)^2\eta(11z)^2$ for the normalized cusp form of weight 2 and level 11. It corresponds to the curve `11a1`, with $L(E,s)=L(f,s)$. [Martin–Ono, Theorem 1](https://uva.theopenscholar.com/files/ken-ono/files/026_8.pdf#page=2) · [Newform 11.2.a.a and the curve class 11.a](https://www.lmfdb.org/ModularForm/GL2/Q/holomorphic/11/2/a/a/)
 
-Martin–Onoの積表示に従うと、導手11、重さ2の正規化新形式は $f(z)=\eta(z)^2\eta(11z)^2$ です。導手11の楕円曲線 `11a1` に対応する新形式であり、$L(E,s)=L(f,s)$ が成り立ちます。 [Martin–Onoの定理1](https://uva.theopenscholar.com/files/ken-ono/files/026_8.pdf#page=2) · [新形式11.2.a.aと曲線クラス11.a](https://www.lmfdb.org/ModularForm/GL2/Q/holomorphic/11/2/a/a/)
-
-$t>0$、$q=e^{-2\pi t}$ と置き、$P(q)=\prod_{n\ge1}(1-q^n)$ とします。$\eta$ の二つの先頭因子を二乗して掛けると $q^{2/24}q^{22/24}=q$ なので、
+Write $q=e^{-2\pi t}$ for $t>0$ and $P(q)=\prod_{n\ge1}(1-q^n)$. The leading factors multiply to $q^{2/24}q^{22/24}=q$, so
 
 $$
 f(it)=qP(q)^2P(q^{11})^2.
 $$
 
-$0<q<1$ で $P(q)$ は正です。有限積の各因子の正値性に加え、十分先からの積に長さに依らない下界があるためです。 [実無限積のLean証明](ElevenA1QProduct.lean) · [Mathlibの無限積との一致](ElevenA1TProd.lean)
+Every factor is in $(0,1]$. A bound on the tails keeps the infinite product positive. Both products are at most $1$, so the leading factor $q$ gives the upper bound. [Positive real product in Lean](ElevenA1QProduct.lean) · [Identification with Mathlib’s infinite product](ElevenA1TProd.lean)
 
-## 2. 有限区間で積を下から押さえる
+### The product stays below a decaying envelope
 
-$1\le t\le2$ なら、$e^{2\pi t}\ge 1+2\pi t\ge3$ なので、$q\le1/3$。また $q^{11}\le q$ です。有限積の下界を $k=0$ に適用すると、$0\le u\le1/3$ で $P(u)\ge1/2$ が得られます。したがって同じ区間で
+```mermaid
+xychart-beta
+    title "Eta product and its exponential envelope"
+    x-axis "t on the imaginary axis" ["0.25", "0.50", "0.75", "1.00", "1.25", "1.50", "1.75", "2.00"]
+    y-axis "log10 of the value" -6 --> 0
+    line [-0.933, -1.404, -2.054, -2.730, -3.411, -4.093, -4.775, -5.458]
+    line [-0.682, -1.364, -2.047, -2.729, -3.411, -4.093, -4.775, -5.458]
+```
+
+The lower line is the eta product, sampled with 200 factors in each product. The upper line is $e^{-2\pi t}$. Each vertical unit is a factor of ten. The illustration rounds sampled values to three decimals. The Lean inequalities hold pointwise, including between samples. [Complex product in Lean](ElevenA1EtaEuler.lean)
+
+## 2. A small interval gives a positive contribution
+
+For $1\le t\le2$, the inequality $e^{2\pi t}\ge1+2\pi t\ge3$ gives $q\le1/3$, and $q^{11}\le q$. The finite-product estimate yields $P(u)\ge1/2$ for $0\le u\le1/3$. Thus
 
 $$
-f(it)\ \ge\ \frac{q}{16}\ \ge\ \frac{e^{-4\pi}}{16}>0.
+f(it)\ge\frac{q}{16}\ge\frac{e^{-4\pi}}{16}>0\qquad(1\le t\le2).
 $$
 
-Leanでは、周波数を任意の実数 $b>0$ として、複素指数関数による同じ積表示を $q=e^{-bt}$ で実数の式に移します。区間の下界には $b\ge2$ を使います。古典的な積では $b=2\pi$ です。 [複素指数関数と区間下界のLean証明](ElevenA1EtaEuler.lean)
+The interval has length $1$, so its lower bound also bounds the contribution to the integral. The rest of the positive axis contributes a nonnegative amount. Lean first proves the product identity with frequency $b>0$ and uses $b\ge2$ for the interval bound. The classical frequency is $b=2\pi$. [Product and interval estimate in Lean](ElevenA1EtaEuler.lean) · [Integral estimate in Lean](ElevenA1MellinBound.lean)
 
-## 3. 中心値に移す
+```mermaid
+flowchart LR
+    Q["Each product factor is at most 1"] --> U["Upper bound controls the whole integral"]
+    B["Product has a positive lower bound on [1, 2]"] --> P["A unit interval contributes positive area"]
+    U --> I["The integral is finite and positive"]
+    P --> I
+    I -.-> L["Match the integral to the curve's L-value"]
+```
 
-カスプ形式に対するMellin変換は
+## 3. Connect the integral to the central value
+
+The Mellin transform of the cusp form gives
 
 $$
 (2\pi)^{-s}\Gamma(s)L(f,s)
-  =\int_0^\infty f(it)t^{s-1}\,dt
+  =\int_0^\infty f(it)t^{s-1}\,dt.
 $$
 
-を与えます。カスプ条件により両端で積分が収束し、左辺と右辺は解析接続で一致します。$s=1$ では $\Gamma(1)=1$ なので、全域の非負性と長さ1の区間 $[1,2]$ の下界から
+The cusp conditions ensure convergence at both ends and give the analytic continuation used in the classical argument. At $s=1$, $\Gamma(1)=1$. Consequently,
 
 $$
-L(E,1)
-=2\pi\int_0^\infty f(it)\,dt
-\ \ge\ \frac{\pi}{8}e^{-4\pi}>0.
+L(E,1)=2\pi\int_0^\infty f(it)\,dt
+       \ge\frac{\pi}{8}e^{-4\pi}>0.
 $$
 
-従って解析的階数は0です。 [Mathlibのカスプ形式とMellin変換](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/ModularForms/LFunction.html) · [Mathlibのガンマ因子の正規化](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/SpecialFunctions/Gamma/Deligne.html)
+This yields analytic rank zero in the classical argument. [Mathlib’s cusp-form Mellin transform](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/ModularForms/LFunction.html) · [Gamma-factor normalization](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Analysis/SpecialFunctions/Gamma/Deligne.html)
 
-## Leanで残る接続
+## Formalization boundary
 
-複素指数関数で書いた積の実部が正の半直線上で可積分なら、区間 $[1,2]$ の下界を積分し、全区間の積分が $e^{-4\pi}/16$ 以上となることをLeanで証明しました。曲線の中心値につなぐには、積をMathlibの `ModularForm.eta` と導手11の新形式に結び付けて可積分性を示し、カスプ幅1の正規化と曲線のL関数との同一性を確認します。 [積分の下界のLean証明](ElevenA1MellinBound.lean) · [Mathlibのカスプ形式とMellin変換](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/ModularForms/LFunction.html#CuspForm.Λ_eq_mellin)
+Lean verifies integrability for every $b>0$ by comparing the measurable product with $e^{-bt}$. For $b\ge2$, it proves the lower bound without an integrability hypothesis. Lean identifies the product with Mathlib's `ModularForm.eta` at $b=2\pi$. It computes the Mellin transform of the actual eta product at $s=1$ as the real integral embedded in $\mathbb C$, and proves its real part is at least $e^{-4\pi}/16$. [Real integral](ElevenA1MellinBound.lean) [Dedekind eta and Mellin proof](ElevenA1EtaMellin.lean)
+
+The remaining formal work is to construct the normalized level-11 cusp form from this eta product, apply the cusp-width-one normalization, and identify its L-function with that of the curve. The classical eta-quotient criterion gives concrete checks for the first step. The two exponent sums are $2+22=24$ and $22+2=24$, the character is trivial because $11^2$ is a square, and the cusp-order calculation gives order $1$ at each of the two cusps. These checks specify the inputs for a future Lean cusp-form construction. [Eta-quotient criteria](https://msp.org/involve/2020/13-5/involve-v13-n5-p12-s.pdf#page=4) [Mathlib's Mellin identity](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/ModularForms/LFunction.html#CuspForm.Λ_eq_mellin)
