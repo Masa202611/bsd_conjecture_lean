@@ -1,0 +1,56 @@
+name = "bsd_conjecture_lean"
+version = "0.1.0"
+license = "Apache-2.0"
+defaultTargets = ["BSDConjectureLean"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/Masa202611/mathlib4.git"
+rev = "f949b44f5c5e376896d3fd510014e67a45ef28b5"
+
+[[lean_lib]]
+name = "BSDConjectureLean"
+roots = [
+  "BSDConjectureLean",
+  "ElevenA1Descent",
+  "ElevenA1DescentField",
+  "ElevenA1DescentInjective",
+  "ElevenA1DescentMap",
+  "ElevenA1DescentNorm",
+  "ElevenA1DescentNumerator",
+  "ElevenA1DescentPolynomial",
+  "ElevenA1EtaEuler",
+  "ElevenA1FactorParity",
+  "ElevenA1IntegerCoordinates",
+  "ElevenA1IntegerRing",
+  "ElevenA1Local",
+  "ElevenA1MellinBound",
+  "ElevenA1NormApproximation",
+  "ElevenA1NormCover",
+  "ElevenA1NormCoverSound",
+  "ElevenA1OrderNorm",
+  "ElevenA1OrderResidues",
+  "ElevenA1PrimeFactorNorm",
+  "ElevenA1PrimeIdealSupport",
+  "ElevenA1PrimeResidue",
+  "ElevenA1PrincipalIdeals",
+  "ElevenA1QProduct",
+  "ElevenA1RamificationAtTwo",
+  "ElevenA1Rank",
+  "ElevenA1RationalDenominators",
+  "ElevenA1RealRoot",
+  "ElevenA1ResidueRoots",
+  "ElevenA1SquareNumerator",
+  "ElevenA1TProd",
+  "ElevenA1UnitGroup",
+  "ElevenA1UnitReduction",
+  "FactorParitySquare",
+  "RationalTwoDescentChord",
+  "RationalTwoDescentHalving",
+  "RationalTwoDescentHom",
+  "RationalTwoDescentKernel",
+  "RefinedBSDValuations",
+  "TwoDescentHalving",
+  "TwoDescentNormCertificate",
+  "TwoDescentSquareClasses",
+]

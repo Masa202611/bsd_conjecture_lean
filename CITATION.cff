@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite this repository."
+title: "Birch and Swinnerton-Dyer research in Lean"
+authors:
+  - family-names: Masa202611
+version: "0.1.0"
+license: Apache-2.0
+repository-code: "https://github.com/Masa202611/bsd_conjecture_lean"
