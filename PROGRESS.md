@@ -97,6 +97,10 @@ Lean verifies five points over $\mathbb F_2$ and trace $-2$ for `389a1`. The Lea
 
 The reusable analytic statements cover local normalization by a nonzero factor, root-number parity, and analytic-order bounds from logarithmic moments. The bounds concern analytic order. Applying them to families still requires input that links the analytic and arithmetic ranks. [Normalization and parity](BSDAnalyticNormalization.lean) [Mellin moments](BSDMellinMoments.lean)
 
+### 2026-12-05 · Vertical cusp limits give the central period relation
+
+Lean derives both representative independence and the Hecke row identities from limits of a primitive $P$. The chain rule makes $2P(z)+P(2z)+P(z/2)+P((z+1)/2)$ constant for an eigenfunction with $T_2 f=-2f$. Taking vertical limits and subtracting the sums at the ends of an edge gives its Hecke row identity. The winding certificate then gives equal potentials at $0$ and $\infty$. This implication still assumes the analytic Hecke equation, the existence of the specified limits, and compatible edge periods for the primitive. [Lean proof](Curve389A1CuspLimits.lean) · [Diagram and derivation](ANALYTIC-389A1.md#how-a-hecke-equation-controls-the-endpoint-values)
+
 ## The classical rank-zero argument for 11a1
 
 - **Analytic.** The level-11 newform is $f(z)=\eta(z)^2\eta(11z)^2$. At $s=1$, the Mellin formula and the curve–newform identification give $L(E,1)=2\pi\int_0^\infty f(it)\,dt>0$. The formal connection from the product to the curve's L-function remains a milestone. [Visual derivation](ANALYTIC-11A1.md) · [Martin–Ono, Theorem 1](https://uva.theopenscholar.com/files/ken-ono/files/026_8.pdf#page=2) · [LMFDB newform](https://www.lmfdb.org/ModularForm/GL2/Q/holomorphic/11/2/a/a/)

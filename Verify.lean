@@ -17,3 +17,7 @@ import BSDConjectureLean
 #print axioms BSD.Curve389A1.winding_certificate
 #print axioms BSD.Curve389A1.infinity_potential_eq_zero_cusp_of_hecke_periods
 #print axioms BSD.Curve389A1.analyticOrderAt_eq_two_of_edge_periods
+#print axioms BSD.Curve389A1.heckePrimitive_eqOn_const
+#print axioms BSD.Curve389A1.VerticalCuspLimits.sameCusp
+#print axioms BSD.Curve389A1.heckePeriodValue_eq_zero_of_vertical_limits
+#print axioms BSD.Curve389A1.infinity_potential_eq_zero_cusp_of_vertical_limits

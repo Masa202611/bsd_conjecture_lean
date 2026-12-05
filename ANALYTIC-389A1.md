@@ -5,7 +5,7 @@ The curve $y^2+y=x^3+x^2-2x$ has conductor 389 and known algebraic and analytic 
 | Question | Evidence in this repository |
 | --- | --- |
 | Where does $a_2=-2$ come from? | Lean counts five points over $\mathbb F_2$ on the model's reduction. [Local calculation](Curve389A1Local.lean) |
-| What forces the central period to vanish? | Lean checks a finite integer identity of Manin and Hecke relation rows and proves its consequence for period pairings satisfying the listed relations. [Integer certificate](Curve389A1PeriodCertificate.lean) · [Period interpretation](Curve389A1HeckePeriods.lean) |
+| What forces the central period to vanish? | Lean checks a finite integer identity of Manin and Hecke rows. A primitive of a Hecke eigenfunction supplies the endpoint relations once its vertical cusp limits and edge pairing are given. [Integer certificate](Curve389A1PeriodCertificate.lean) · [Cusp-limit proof](Curve389A1CuspLimits.lean) |
 | Why can the analytic rank be at most two? | Exact rational arithmetic checks that the normalized $q$-series quotient crosses zero once on the relevant half of the imaginary axis. Lean proves an upper-bound theorem for a kernel satisfying the sign and Fricke hypotheses. [Arithmetic check](check_389a1_q_sign.py) · [Upper-bound theorem](Curve389A1MellinBound.lean) |
 
 ## An integer certificate for central vanishing
@@ -35,7 +35,32 @@ $$
 (P(v)-P(u))+(P(w)-P(v))+(P(u)-P(w))=0.
 $$
 
-Lean identifies those two patterns in the actual computed Manin rows at level 389. It uses a period pairing compatible with oriented edges and a potential invariant under changes of homogeneous cusp representative. The rank-two implication then derives the Manin relations directly from those hypotheses. [Manin rows from endpoint differences](Curve389A1ManinPeriods.lean)
+Lean identifies those two patterns in the computed Manin rows at level 389. It uses a period pairing compatible with oriented edges and a potential invariant under changes of homogeneous cusp representative. [Manin rows from endpoint differences](Curve389A1ManinPeriods.lean)
+
+## How a Hecke equation controls the endpoint values
+
+Suppose `f` satisfies the weight-two equation $T_2 f=-2f$ and $P'=f$ in the upper half-plane. The chain rule gives
+
+$$
+\frac{d}{dz}\left(2P(z)+P(2z)+P(z/2)+P((z+1)/2)\right)
+=2f(z)+2f(2z)+\tfrac12 f(z/2)+\tfrac12 f((z+1)/2)=0.
+$$
+
+The expression in parentheses is therefore constant. At a finite cusp $a/c$, approach along the vertical line with real part $a/c$. At infinity, use the common limit along vertical lines with any fixed real part. The three affine maps send vertical lines to vertical lines, with finite endpoint coordinates $(2a,c)$, $(a,2c)$, and $(a+c,2c)$ in homogeneous notation. The same formulas preserve the cusp at infinity. Taking limits gives the same weighted sum at every cusp. [Chain rule and limits](Curve389A1HeckePrimitive.lean) · [Affine maps at cusps](Curve389A1CuspLimits.lean) · [Weight-two Hecke formula](https://wstein.org/books/modform/modform/weight_two.html#hecke-operators)
+
+```mermaid
+flowchart LR
+    E["Hecke equation for f<br/>and primitive P"] --> C["Four-term sum of P<br/>is constant"]
+    V["Vertical cusp limits<br/>assumed for P"] --> S["Same weighted sum<br/>at both ends of an edge"]
+    C --> S
+    S --> H["Subtract the endpoint sums<br/>Each Hecke period is zero"]
+    B["Compatible edge periods<br/>assumed"] --> H
+    B --> M
+    M["Manin edge relations<br/>and integer certificate"] --> W["Central period is zero"]
+    H --> W
+```
+
+Uniqueness of the limits also shows that two homogeneous representatives of a cusp give the same value. The resulting theorem derives the equality of the endpoint values at $0$ and $\infty$ from the analytic Hecke equation, the vertical limits and the compatibility of the period pairing with the labeled edges.
 
 ## Two sign changes supply an upper bound
 
@@ -56,9 +81,9 @@ Under the positive Fricke relation $w(1/(389t))=389t^2w(t)$ for $w(t)=f(it)$, th
 
 ## Combining the checks
 
-For an analytic completed function $F$ with $F(2-s)=F(s)$ near $1$, the order at $1$ is even. Once the formal period and the completed function are identified, the winding certificate supplies $F(1)=0$. The independent upper bound then forces order two. Lean checks the implication from compatible edge periods, the Hecke equations, central normalization, reflection and the upper bound. [Rank-two implication](Curve389A1ManinPeriods.lean)
+For an analytic completed function $F$ with $F(2-s)=F(s)$ near $1$, the order at $1$ is even. Once the formal period and the completed function are identified, the winding certificate supplies $F(1)=0$. The independent upper bound then forces order two. [Rank-two implication](Curve389A1ManinPeriods.lean)
 
-The formal work remaining includes the actual modular period pairing and its Hecke eigenvalue, the rational interval check for the actual newform, and the identification with the elliptic curve's L-function. The project records this as partial formalization of the known case.
+The remaining formal inputs include constructing the primitive of the level-389 newform, establishing its eigenvalue and vertical limits, and identifying the edge pairing. The rational interval check for the actual newform and the identification with the elliptic curve's L-function are also open in Lean. The project records this as partial formalization of the known case.
 
 ### Reproduce the arithmetic
 

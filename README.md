@@ -48,7 +48,7 @@ xychart-beta
 
 ## Rank two at conductor 389
 
-For `389a1`, Lean checks that an integer combination of 378 Manin and Hecke relation rows is exactly 290 times the central modular symbol. An independent rational-interval computation bounds the analytic rank under the classical newform identification. The formal connection to the actual curve's L-function is open. [Certificate, sign graph, and verification steps](ANALYTIC-389A1.md)
+For `389a1`, Lean checks that an integer combination of 378 Manin and Hecke rows is exactly 290 times the central modular symbol. Lean also derives central period vanishing for a primitive with the stated Hecke eigenvalue, vertical cusp limits, and compatible edge periods. An independent rational-interval computation supports the analytic rank bound under the classical newform identification. The formal connection to the curve's L-function is open. [Certificate, cusp diagram, and sign graph](ANALYTIC-389A1.md)
 
 ## Build and verify
 
