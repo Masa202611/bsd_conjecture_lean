@@ -25,3 +25,6 @@ import BSDConjectureLean
 #print axioms BSD.Curve389A1.tendsto_finiteCusp_of_integrable_ray
 #print axioms BSD.Curve389A1.exists_finiteCusp_limit_of_cuspForm
 #print axioms BSD.Curve389A1.exists_zeroCusp_limit_of_cuspForm
+#print axioms BSD.Curve389A1.exists_common_infty_limit_of_cuspForm
+#print axioms BSD.Curve389A1.exists_rationalCusp_limit_of_cuspForm
+#print axioms BSD.Curve389A1.exists_verticalCuspLimits_of_cuspForm

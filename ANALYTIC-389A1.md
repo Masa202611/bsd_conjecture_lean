@@ -82,6 +82,22 @@ flowchart LR
 
 For a weight-two cusp form of an arithmetic group, Lean identifies the transformed derivative with $i$ times its slash translate, the cusp form written in the new coordinates. Mathlib gives exponential decay for that translate at infinity. This proves existence of the finite cusp limit for a primitive, including the cusp $0$ in the winding period. [Cusp-form limit theorem](Curve389A1CuspFormLimits.lean) · [Mathlib exponential estimate](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/ModularForms/QExpansion.html#CuspFormClass.exp_decay_atImInfty%27)
 
+## Why vertical lines share a limit at infinity
+
+Absolute integrability along the imaginary axis gives one reference limit. At height $y$, join $iy$ to $x+iy$ by the horizontal segment $s\mapsto sx+iy$, $0\le s\le1$. Its length is $|x|$. The cusp-form bound is uniform in the real part, so for sufficiently large $y$,
+
+$$
+\left|P(x+iy)-P(iy)\right|\le |x|\,C e^{-\kappa y},\qquad \kappa>0.
+$$
+
+This difference tends to zero for every fixed $x$, including negative real parts. Lean uses the mean-value inequality on the segment. For each finite rational cusp, it reduces the fraction and uses Bézout's identity to build the determinant-one chart. These results give all of the endpoint limits in `VerticalCuspLimits` once a primitive is given. [Lean proof](Curve389A1CuspFormLimits.lean)
+
+```mermaid
+flowchart LR
+    A["P(iy)<br/>One reference limit"] --- S["Horizontal segment at height y<br/>Difference bounded by |x| C exp(−κy)"]
+    S --- B["P(x + iy)<br/>Same limit for every fixed x"]
+```
+
 ## Two sign changes supply an upper bound
 
 Write $q=e^{-2\pi t}$ and $Q(q)=f(q)/q$ for the weight-two newform's $q$-series quotient, extended to $Q(0)=1$. The script computes the first 96 coefficients from finite-field point counts and Hecke recurrences. A geometric majorant bounds the infinite tail using $|a_n|\le n^2$. On $0\le q\le 3/4$, rational intervals give $Q'(q)<-1$, $Q(19/50)>0$, and $Q(2/5)<0$. The fixed-point $q$ for the Fricke involution lies between $1/2$ and $3/4$. [Exact rational check](check_389a1_q_sign.py) · [Fixed-point bound in Lean](Curve389A1MellinBound.lean)
@@ -103,7 +119,7 @@ Under the positive Fricke relation $w(1/(389t))=389t^2w(t)$ for $w(t)=f(it)$, th
 
 For an analytic completed function $F$ with $F(2-s)=F(s)$ near $1$, the order at $1$ is even. Once the formal period and the completed function are identified, the winding certificate supplies $F(1)=0$. The independent upper bound then forces order two. [Rank-two implication](Curve389A1ManinPeriods.lean)
 
-The remaining formal inputs include constructing the primitive of the level-389 newform, establishing its eigenvalue and the common vertical limit at infinity, and identifying the edge pairing. The rational interval check for the actual newform and the identification with the elliptic curve's L-function are also open in Lean. The project records this as partial formalization of the known case.
+The remaining formal inputs include constructing the primitive of the level-389 newform, establishing its eigenvalue, and identifying the edge pairing. The rational interval check for the actual newform and the identification with the elliptic curve's L-function are also open in Lean. The project records this as partial formalization of the known case.
 
 ### Reproduce the arithmetic
 

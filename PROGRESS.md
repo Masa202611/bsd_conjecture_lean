@@ -107,6 +107,10 @@ Lean verifies the determinant-one coordinate change $\gamma(-d/c+iy)=a/c+i/(c^2y
 
 For a weight-two cusp form of an arithmetic subgroup, the derivative along the chart is $i$ times its slash translate. The exponential estimate for the translate now supplies the integrability hypothesis, including for the chart at zero. The theorem assumes a primitive and proves existence of its finite endpoint value. [Cusp-form limit](Curve389A1CuspFormLimits.lean)
 
+### 2026-12-05 · One limit at infinity and all rational cusp values
+
+An absolutely convergent integral supplies the limit on the imaginary axis. A horizontal comparison bounds the difference from any fixed vertical line at height $y$ by $|x|Ce^{-\kappa y}$. Reducing each finite rational cusp and completing its coordinates with Bézout's identity supplies a determinant-one chart there. Lean now constructs `VerticalCuspLimits` from a primitive of a weight-two cusp form of an arithmetic group. [Lean construction](Curve389A1CuspFormLimits.lean) · [Horizontal comparison](ANALYTIC-389A1.md#why-vertical-lines-share-a-limit-at-infinity)
+
 ## The classical rank-zero argument for 11a1
 
 - **Analytic.** The level-11 newform is $f(z)=\eta(z)^2\eta(11z)^2$. At $s=1$, the Mellin formula and the curve–newform identification give $L(E,1)=2\pi\int_0^\infty f(it)\,dt>0$. The formal connection from the product to the curve's L-function remains a milestone. [Visual derivation](ANALYTIC-11A1.md) · [Martin–Ono, Theorem 1](https://uva.theopenscholar.com/files/ken-ono/files/026_8.pdf#page=2) · [LMFDB newform](https://www.lmfdb.org/ModularForm/GL2/Q/holomorphic/11/2/a/a/)
