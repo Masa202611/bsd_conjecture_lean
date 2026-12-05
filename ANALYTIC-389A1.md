@@ -62,6 +62,26 @@ flowchart LR
 
 Uniqueness of the limits also shows that two homogeneous representatives of a cusp give the same value. The resulting theorem derives the equality of the endpoint values at $0$ and $\infty$ from the analytic Hecke equation, the vertical limits and the compatibility of the period pairing with the labeled edges.
 
+## Obtaining a finite cusp limit from a convergent integral
+
+For a determinant-one matrix with entries $a,b,c,d$ and $c\ne0$, write $\gamma(z)=(az+b)/(cz+d)$. Its action on the vertical line above $-d/c$ is
+
+$$
+\gamma\left(-\frac{d}{c}+iy\right)=\frac{a}{c}+\frac{i}{c^2y}\qquad(y>0).
+$$
+
+As $y$ increases, the transformed point moves down toward $a/c$. If $P'=f$, the derivative of $P(\gamma(z))$ along the vertical line is $i f(\gamma(z))/(cz+d)^2$. The fundamental theorem of calculus expresses the endpoint value as the primitive's value at height one plus the integral of that derivative from $1$ to $\infty$. Lean proves convergence from absolute integrability and proves that exponential decay of the continuous integrand suffices. [Lean proof](Curve389A1CuspIntegral.lean)
+
+```mermaid
+flowchart LR
+    R["Ray above −d/c<br/>Height y tends to infinity"] -->|"Determinant-one cusp chart"| C["Approach above a/c<br/>Height 1/(c²y) tends to zero"]
+    D["Exponential decay<br/>of the translated cusp form"] --> I["Absolutely convergent<br/>tail integral"]
+    I --> L["Primitive has<br/>a finite cusp limit"]
+    C --> L
+```
+
+For a weight-two cusp form of an arithmetic group, Lean identifies the transformed derivative with $i$ times its slash translate, the cusp form written in the new coordinates. Mathlib gives exponential decay for that translate at infinity. This proves existence of the finite cusp limit for a primitive, including the cusp $0$ in the winding period. [Cusp-form limit theorem](Curve389A1CuspFormLimits.lean) · [Mathlib exponential estimate](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/ModularForms/QExpansion.html#CuspFormClass.exp_decay_atImInfty%27)
+
 ## Two sign changes supply an upper bound
 
 Write $q=e^{-2\pi t}$ and $Q(q)=f(q)/q$ for the weight-two newform's $q$-series quotient, extended to $Q(0)=1$. The script computes the first 96 coefficients from finite-field point counts and Hecke recurrences. A geometric majorant bounds the infinite tail using $|a_n|\le n^2$. On $0\le q\le 3/4$, rational intervals give $Q'(q)<-1$, $Q(19/50)>0$, and $Q(2/5)<0$. The fixed-point $q$ for the Fricke involution lies between $1/2$ and $3/4$. [Exact rational check](check_389a1_q_sign.py) · [Fixed-point bound in Lean](Curve389A1MellinBound.lean)
@@ -83,7 +103,7 @@ Under the positive Fricke relation $w(1/(389t))=389t^2w(t)$ for $w(t)=f(it)$, th
 
 For an analytic completed function $F$ with $F(2-s)=F(s)$ near $1$, the order at $1$ is even. Once the formal period and the completed function are identified, the winding certificate supplies $F(1)=0$. The independent upper bound then forces order two. [Rank-two implication](Curve389A1ManinPeriods.lean)
 
-The remaining formal inputs include constructing the primitive of the level-389 newform, establishing its eigenvalue and vertical limits, and identifying the edge pairing. The rational interval check for the actual newform and the identification with the elliptic curve's L-function are also open in Lean. The project records this as partial formalization of the known case.
+The remaining formal inputs include constructing the primitive of the level-389 newform, establishing its eigenvalue and the common vertical limit at infinity, and identifying the edge pairing. The rational interval check for the actual newform and the identification with the elliptic curve's L-function are also open in Lean. The project records this as partial formalization of the known case.
 
 ### Reproduce the arithmetic
 

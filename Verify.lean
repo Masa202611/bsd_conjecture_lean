@@ -21,3 +21,7 @@ import BSDConjectureLean
 #print axioms BSD.Curve389A1.VerticalCuspLimits.sameCusp
 #print axioms BSD.Curve389A1.heckePeriodValue_eq_zero_of_vertical_limits
 #print axioms BSD.Curve389A1.infinity_potential_eq_zero_cusp_of_vertical_limits
+#print axioms BSD.Curve389A1.cuspChart_verticalLine
+#print axioms BSD.Curve389A1.tendsto_finiteCusp_of_integrable_ray
+#print axioms BSD.Curve389A1.exists_finiteCusp_limit_of_cuspForm
+#print axioms BSD.Curve389A1.exists_zeroCusp_limit_of_cuspForm

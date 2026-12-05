@@ -18,6 +18,8 @@ roots = [
   "BSDMellinSignChanges",
   "BSDMomentBound",
   "Curve389A1AnalyticRankCertificate",
+  "Curve389A1CuspFormLimits",
+  "Curve389A1CuspIntegral",
   "Curve389A1CuspLimits",
   "Curve389A1HeckePeriods",
   "Curve389A1HeckePrimitive",
