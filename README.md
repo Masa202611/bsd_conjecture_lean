@@ -50,6 +50,10 @@ xychart-beta
 
 For `389a1`, Lean checks that an integer combination of 378 Manin and Hecke rows is exactly 290 times the central modular symbol. The period argument uses the Hecke eigenvalue and compatible edge periods. Lean now constructs all its cusp endpoint values from a primitive of a weight-two cusp form. An independent rational-interval computation supports the analytic rank bound under the classical newform identification. The formal connection to the curve's L-function is open. [Certificate, cusp diagrams, and sign graph](ANALYTIC-389A1.md)
 
+## Local divisibility and saturation
+
+Lean proves that restriction with a trace reflects divisibility by $n$ when the trace degree is coprime to $n$. A separate theorem shows how a family of local tests can certify saturation of a subgroup of an abelian group. At the good prime 19 of `389a1`, the two points $(0,0)$ and $(1,0)$ have the same triple after reduction, so the test modulo five detects the sum of their coefficients. Its kernel in the coefficient lattice has index five. [General theorems and an illustrated example](LOCAL-TORSION.md)
+
 ## Build and verify
 
 The project pins Lean `v4.37.0-rc1` and the exact public Mathlib fork revision used for the local checks.

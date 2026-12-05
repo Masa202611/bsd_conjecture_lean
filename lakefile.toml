@@ -13,6 +13,9 @@ name = "BSDConjectureLean"
 roots = [
   "BSDAnalyticNormalization",
   "BSDConjectureLean",
+  "BSDCyclicFive",
+  "BSDLocalDivisibility",
+  "BSDLocalTorsionControl",
   "BSDMellinMoments",
   "BSDMellinQModel",
   "BSDMellinSignChanges",
@@ -27,6 +30,8 @@ roots = [
   "Curve389A1ManinPeriods",
   "Curve389A1MellinBound",
   "Curve389A1PeriodCertificate",
+  "Curve389A1Prime19",
+  "Curve389A1Reduction19",
   "ElevenA1CuspL",
   "ElevenA1Descent",
   "ElevenA1DescentField",

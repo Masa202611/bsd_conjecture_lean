@@ -38,6 +38,12 @@ Solid arrows show the order of work on `11a1`. The dotted arrows show research d
 
 ## Verification log
 
+### 2026-12-06 · General local divisibility and the first curve certificate
+
+- Lean proves the finite-group divisibility test, coprime trace descent, and a saturation criterion for a family of local observations. An integer example demonstrates why the coprime trace hypothesis matters. [General Lean theorems](BSDLocalDivisibility.lean)
+- On `389a1`, the test at 19 gives the exact equation $u+v=0\pmod{5}$ on the coefficients of two specified points. It supplies one local condition for the saturation criterion. Constructing the complete detecting family and relating the arithmetic maps to integral Selmer complexes remain open in this project. [Point count](Curve389A1Prime19.lean) · [Formal reduction](Curve389A1Reduction19.lean) · [Proof guide](LOCAL-TORSION.md)
+- The degree-five group ring has an integral compatibility condition between its two character components. A separate pair of matrices shows how the first-order terms can differ while the determinants and augmentations agree. [Character compatibility](BSDCyclicFive.lean) · [First-order example](BSDLocalTorsionControl.lean)
+
 ### 2026-12-01 · Local computations and the first descent certificates
 
 - **Literature and control experiment.** A rank-zero twist and a rank-two twist share their first five prime factors and their functional equation sign. The finite-field point counts agree under direct enumeration and a separate quadratic-character sum. [Data, controls and sources](RESEARCH.md)

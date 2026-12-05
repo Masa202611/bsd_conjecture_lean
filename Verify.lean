@@ -28,3 +28,13 @@ import BSDConjectureLean
 #print axioms BSD.Curve389A1.exists_common_infty_limit_of_cuspForm
 #print axioms BSD.Curve389A1.exists_rationalCusp_limit_of_cuspForm
 #print axioms BSD.Curve389A1.exists_verticalCuspLimits_of_cuspForm
+#print axioms BSD.CyclicFive.components_exist_iff
+#print axioms BSD.CyclicFive.padic_components_existUnique_iff
+#print axioms BSD.CyclicFive.controls_first_order
+#print axioms BSD.LocalDivisibility.exists_zsmul_eq_iff_of_mul_zsmul_eq_zero
+#print axioms BSD.LocalDivisibility.exists_zsmul_eq_map_iff_of_coprime_trace
+#print axioms BSD.LocalDivisibility.mem_range_of_zsmul_mem_range_of_local_tests
+#print axioms BSD.LocalDivisibility.five_mul_one_does_not_reflect_five_divisibility
+#print axioms BSD.Curve389A1.pointCount_nineteen
+#print axioms BSD.Curve389A1.reduction_mem_five_multiples_iff
+#print axioms BSD.Curve389A1.reductionKernel19_index

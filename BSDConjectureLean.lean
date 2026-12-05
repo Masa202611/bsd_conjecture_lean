@@ -1,5 +1,8 @@
 module
 
+public import BSDLocalDivisibility
+public import BSDLocalTorsionControl
+public import Curve389A1Reduction19
 public import ElevenA1Rank
 public import ElevenA1CuspL
 public import Curve389A1CuspFormLimits
