@@ -11,7 +11,19 @@ rev = "f949b44f5c5e376896d3fd510014e67a45ef28b5"
 [[lean_lib]]
 name = "BSDConjectureLean"
 roots = [
+  "BSDAnalyticNormalization",
   "BSDConjectureLean",
+  "BSDMellinMoments",
+  "BSDMellinQModel",
+  "BSDMellinSignChanges",
+  "BSDMomentBound",
+  "Curve389A1AnalyticRankCertificate",
+  "Curve389A1HeckePeriods",
+  "Curve389A1Local",
+  "Curve389A1ManinPeriods",
+  "Curve389A1MellinBound",
+  "Curve389A1PeriodCertificate",
+  "ElevenA1CuspL",
   "ElevenA1Descent",
   "ElevenA1DescentField",
   "ElevenA1DescentInjective",
@@ -51,6 +63,7 @@ roots = [
   "RationalTwoDescentHom",
   "RationalTwoDescentKernel",
   "RefinedBSDValuations",
+  "SparsePeriodCertificate",
   "TwoDescentHalving",
   "TwoDescentNormCertificate",
   "TwoDescentSquareClasses",

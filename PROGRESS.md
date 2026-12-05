@@ -91,6 +91,12 @@ The lower bound has no integrability hypothesis. Four audited declarations in th
 
 At $b=2\pi$, Lean identifies the exponential product with Mathlib's Dedekind eta product $\eta(z)^2\eta(11z)^2$. At $s=1$, its complex Mellin transform is the embedded real integral, and its real part is at least $e^{-4\pi}/16$. Three audited declarations in this module use the same standard axioms. The curve's L-value still requires the level-11 cusp form and the curve-to-newform identification. [Dedekind eta and Mellin proof](ElevenA1EtaMellin.lean) [Remaining proof steps](ANALYTIC-11A1.md#formalization-boundary)
 
+### 2026-12-05 · Rank-two checkpoint at conductor 389
+
+Lean verifies five points over $\mathbb F_2$ and trace $-2$ for `389a1`. The Lean kernel regenerates the relation rows and proves that an integer combination of 378 of them is exactly $290$ times the central symbol. A rational interval calculation bounds the full $q$-series quotient and gives a unique sign change on the upper half of the imaginary axis. Lean derives both Manin relations by reversing an edge or telescoping around a triangle. The central period, even reflection, and order-at-most-two implication are connected through explicitly stated Lean hypotheses. [Manin period proof](Curve389A1ManinPeriods.lean) The link from the actual newform to these hypotheses and to the elliptic curve's L-function remains open in Lean. [Case study and checks](ANALYTIC-389A1.md)
+
+The reusable analytic statements cover local normalization by a nonzero factor, root-number parity, and analytic-order bounds from logarithmic moments. The bounds concern analytic order. Applying them to families still requires input that links the analytic and arithmetic ranks. [Normalization and parity](BSDAnalyticNormalization.lean) [Mellin moments](BSDMellinMoments.lean)
+
 ## The classical rank-zero argument for 11a1
 
 - **Analytic.** The level-11 newform is $f(z)=\eta(z)^2\eta(11z)^2$. At $s=1$, the Mellin formula and the curve–newform identification give $L(E,1)=2\pi\int_0^\infty f(it)\,dt>0$. The formal connection from the product to the curve's L-function remains a milestone. [Visual derivation](ANALYTIC-11A1.md) · [Martin–Ono, Theorem 1](https://uva.theopenscholar.com/files/ken-ono/files/026_8.pdf#page=2) · [LMFDB newform](https://www.lmfdb.org/ModularForm/GL2/Q/holomorphic/11/2/a/a/)

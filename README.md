@@ -1,6 +1,6 @@
 # Birch and Swinnerton–Dyer research in Lean
 
-**Lean 4 verifies algebraic rank zero for the elliptic curve `11a1`. The analytic work follows the level-11 eta product toward the central value of its L-function.**
+**Lean 4 verifies algebraic rank zero for the elliptic curve `11a1`. For the known rank-two curve `389a1`, Lean checks the integer certificate for its central modular symbol.**
 
 > [!IMPORTANT]
 > The general Birch and Swinnerton–Dyer conjecture remains open. [Clay Mathematics Institute](https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/)
@@ -46,6 +46,10 @@ xychart-beta
 | $\#E(\mathbb F_p)$ | 5 | 5 | 5 | 10 |
 | $a_p$ | −2 | −1 | 1 | −2 |
 
+## Rank two at conductor 389
+
+For `389a1`, Lean checks that an integer combination of 378 Manin and Hecke relation rows is exactly 290 times the central modular symbol. An independent rational-interval computation bounds the analytic rank under the classical newform identification. The formal connection to the actual curve's L-function is open. [Certificate, sign graph, and verification steps](ANALYTIC-389A1.md)
+
 ## Build and verify
 
 The project pins Lean `v4.37.0-rc1` and the exact public Mathlib fork revision used for the local checks.
@@ -57,7 +61,7 @@ lake build
 lake env lean Verify.lean
 ```
 
-[Verify.lean](Verify.lean) prints the axiom dependencies of the principal theorems. The audited results use `propext`, `Classical.choice`, and `Quot.sound`.
+[Verify.lean](Verify.lean) prints the axiom dependencies of the principal theorems. The audited results use at most `propext`, `Classical.choice`, and `Quot.sound`. The integer winding certificate has no axiom dependencies.
 
 - [Verification log and milestones](PROGRESS.md)
 - [Research notes, related work, and controlled experiments](RESEARCH.md)
