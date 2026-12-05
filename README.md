@@ -48,7 +48,7 @@ xychart-beta
 
 ## Rank two at conductor 389
 
-For `389a1`, Lean checks that an integer combination of 378 Manin and Hecke rows is exactly 290 times the central modular symbol. The period argument uses the Hecke eigenvalue and compatible edge periods. Lean now constructs all its cusp endpoint values from a primitive of a weight-two cusp form. An independent rational-interval computation supports the analytic rank bound under the classical newform identification. The formal connection to the curve's L-function is open. [Certificate, cusp diagrams, and sign graph](ANALYTIC-389A1.md)
+For `389a1`, Lean checks that an integer combination of 378 Manin and Hecke rows is exactly 290 times the central modular symbol. It constructs the periods from a weight-two cusp form, computes the curve's coefficient at every power of two, and proves that a level-389 weight-two cusp form with matching coefficients would give an entire continuation of the curve's L-series that vanishes at $s=1$. The matching cusp form and an unconditional analytic rank calculation remain to be formalized. An independent rational-interval computation supports the rank bound under the classical newform identification. [Certificate and sign graph](ANALYTIC-389A1.md) · [Period and Euler-factor diagrams](EDGE-PERIODS.md)
 
 ## Local divisibility and saturation
 
@@ -69,6 +69,7 @@ lake env lean Verify.lean
 
 - [Verification log and milestones](PROGRESS.md)
 - [Research notes, related work, and controlled experiments](RESEARCH.md)
+- [Higher-rank literature and reproducible arithmetic checks](FRONTIER-2026-12-05.md)
 - [Citation](CITATION.cff) and [Apache 2.0 license](LICENSE)
 
 Codex assisted with Lean implementation, verification, and documentation.

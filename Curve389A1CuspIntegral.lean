@@ -61,7 +61,8 @@ theorem cuspChart_verticalLine {a b c d y : ℝ} (hDet : a * d - b * c = 1)
   simp only [verticalLine, ofReal_div, ofReal_inv, ofReal_mul, ofReal_pow, add_mul,
     hBase, hHeight, sub_eq_add_neg, neg_div]
 
-private theorem hasDerivAt_cuspChart {a b c d : ℝ} {z : ℂ}
+/-- The derivative of a determinant-one fractional linear transformation. -/
+theorem hasDerivAt_cuspChart {a b c d : ℝ} {z : ℂ}
     (hDet : a * d - b * c = 1) (hz : (c : ℂ) * z + d ≠ 0) :
     HasDerivAt (cuspChart a b c d) (((c : ℂ) * z + d) ^ 2)⁻¹ z := by
   have hNum := ((hasDerivAt_id z).const_mul (a : ℂ)).add_const (b : ℂ)

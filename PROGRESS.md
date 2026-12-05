@@ -38,6 +38,12 @@ Solid arrows show the order of work on `11a1`. The dotted arrows show research d
 
 ## Verification log
 
+### 2026-12-06 · Publish the cusp-period and Euler-factor proofs
+
+- Lean constructs a holomorphic primitive and uses determinant-one cusp charts to show that edges with the same projective label have the same boundary period. The winding certificate then connects to the central Mellin integral. [Proof and diagrams](EDGE-PERIODS.md)
+- Lean proves multiplicativity of the formal elliptic-curve Dirichlet coefficients over any number field and extracts the local factor at each rational prime power. At 2, a comparison with the minimal equation makes the `389a1` factor explicit. Given a matching weight-two cusp form of level 389, Lean constructs an entire continuation of the actual curve series with central value zero. [Multiplicativity](BSDEllipticEuler.lean) · [Conditional continuation theorem](Curve389A1CurveCentral.lean)
+- The independent Python checks reproduce eleven finite-field reduction kernels and check the Gaussian moment and integral precision examples. The arithmetic checks concern reductions of the two specified points. [Literature and checks](FRONTIER-2026-12-05.md)
+
 ### 2026-12-06 · General local divisibility and the first curve certificate
 
 - Lean proves the finite-group divisibility test, coprime trace descent, and a saturation criterion for a family of local observations. An integer example demonstrates why the coprime trace hypothesis matters. [General Lean theorems](BSDLocalDivisibility.lean)

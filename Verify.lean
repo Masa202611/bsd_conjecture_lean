@@ -38,3 +38,13 @@ import BSDConjectureLean
 #print axioms BSD.Curve389A1.pointCount_nineteen
 #print axioms BSD.Curve389A1.reduction_mem_five_multiples_iff
 #print axioms BSD.Curve389A1.reductionKernel19_index
+#print axioms DifferentiableOn.isExactOn_upperHalfPlane
+#print axioms BSD.Curve389A1.exists_edgePeriods_of_cuspForm
+#print axioms BSD.Curve389A1.exists_cuspPotential_with_central_period_zero
+#print axioms BSD.Curve389A1.cuspPotential_sub_eq_completed_one
+#print axioms BSD.Curve389A1.analyticOrderAt_eq_two_of_hecke_equation
+#print axioms WeierstrassCurve.LFunction_isMultiplicative
+#print axioms BSD.rationalLFunction_apply_prime_pow
+#print axioms BSD.Curve389A1.actualLFunction_apply_two_pow
+#print axioms BSD.Curve389A1.actualLFunction_continuation_one_eq_zero
+#print axioms BSD.Curve389A1.actualLFunction_exists_entire_continuation_with_zero

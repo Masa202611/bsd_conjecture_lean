@@ -119,7 +119,7 @@ Under the positive Fricke relation $w(1/(389t))=389t^2w(t)$ for $w(t)=f(it)$, th
 
 For an analytic completed function $F$ with $F(2-s)=F(s)$ near $1$, the order at $1$ is even. Once the formal period and the completed function are identified, the winding certificate supplies $F(1)=0$. The independent upper bound then forces order two. [Rank-two implication](Curve389A1ManinPeriods.lean)
 
-The remaining formal inputs include constructing the primitive of the level-389 newform, establishing its eigenvalue, and identifying the edge pairing. The rational interval check for the actual newform and the identification with the elliptic curve's L-function are also open in Lean. The project records this as partial formalization of the known case.
+Lean now constructs a primitive of the input cusp form, identifies its edge pairing, and derives the eigenvalue equation from matching coefficients of the actual curve. A matching cusp form provides an entire continuation of the curve's L-series and central vanishing. The formal existence of that matching cusp form and the use of the rational interval check to establish analytic rank two remain open in the project. [The proof from cusp values to the curve's L-series](EDGE-PERIODS.md)
 
 ### Reproduce the arithmetic
 

@@ -116,7 +116,8 @@ theorem exists_zeroCusp_limit_of_cuspForm {Γ : Subgroup (GL (Fin 2) ℝ)} [Γ.I
   simpa [ModularGroup.S, Matrix.SpecialLinearGroup.mapGL_coe_matrix] using
     exists_finiteCusp_limit_of_cuspForm f ModularGroup.S hFinite hPrimitive
 
-private theorem hasDerivAt_primitive_vertical {f P : ℂ → ℂ} {x y : ℝ}
+/-- Restrict the complex derivative of a primitive to a vertical line. -/
+theorem hasDerivAt_primitive_vertical {f P : ℂ → ℂ} {x y : ℝ}
     (hy : 0 < y) (hP : ∀ z ∈ upperHalfPlaneSet, HasDerivAt P (f z) z) :
     HasDerivAt (fun s : ℝ => P (verticalLine x s))
       (f (verticalLine x y) * Complex.I) y := by
@@ -247,6 +248,7 @@ theorem exists_verticalCuspLimits_of_cuspForm {Γ : Subgroup (GL (Fin 2) ℝ)} [
   · intro u hu _ x
     simpa only [potential, ite_eq_left hu] using hInfty x
 
+#print axioms hasDerivAt_primitive_vertical
 #print axioms integrableOn_cuspForm_verticalRay
 #print axioms exists_finiteCusp_limit_of_cuspForm
 #print axioms exists_zeroCusp_limit_of_cuspForm
