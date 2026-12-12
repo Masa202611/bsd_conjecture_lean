@@ -6,11 +6,11 @@ The curve $y^2+y=x^3+x^2-2x$ has conductor 389 and known algebraic and analytic 
 | --- | --- |
 | Where does $a_2=-2$ come from? | Lean counts five points over $\mathbb F_2$ on the model's reduction. [Local calculation](Curve389A1Local.lean) |
 | What forces the central period to vanish? | Lean checks a finite integer identity of Manin and Hecke rows. A primitive of a Hecke eigenfunction supplies the endpoint relations once its vertical cusp limits and edge pairing are given. [Integer certificate](Curve389A1PeriodCertificate.lean) · [Cusp-limit proof](Curve389A1CuspLimits.lean) |
-| Why can the analytic rank be at most two? | Exact rational arithmetic checks that the normalized $q$-series quotient crosses zero once on the relevant half of the imaginary axis. Lean proves an upper-bound theorem for a kernel satisfying the sign and Fricke hypotheses. [Arithmetic check](check_389a1_q_sign.py) · [Upper-bound theorem](Curve389A1MellinBound.lean) |
+| Why can the analytic rank be at most two? | Exact rational arithmetic checks that the normalized $q$-series quotient crosses zero once on the relevant half of the imaginary axis. The [64-term Lean proof](AXIS-389A1.md) derives the sign and Fricke identity from the series conditions. [Arithmetic check](check_389a1_q_sign.py) · [Upper-bound theorem](Curve389A1MellinBound.lean) |
 
 ## What the exact-level hypothesis gives
 
-With an independent witness for the integral model, [Lean derives](Curve389A1ExactCentral.lean) the level 389 and the Hecke equation at 2. It proves central vanishing for the form. [The finite test](BSDTraceDetermination.lean) can identify any other candidate satisfying the stated Hecke conditions from 18 prime traces. The [Euler correction](SPLIT-CENTRAL.md) proves positive finite order at the center for the curve under the same hypothesis, without a comparison of the two coefficients at 389. Exact order two remains open.
+With an independent witness for the integral model, [Lean derives](Curve389A1ExactCentral.lean) the level 389 and the Hecke equation at 2. It proves central vanishing for the form. [The finite test](BSDTraceDetermination.lean) can identify any other candidate satisfying the stated Hecke conditions from 18 prime traces. The [Euler correction](SPLIT-CENTRAL.md) proves positive finite order at the center for the curve under the same hypothesis, without a comparison of the two coefficients at 389. Lean also proves that the correction preserves the exact order. To conclude order two, [the interval argument](Curve389A1SeriesTest.lean) still requires a series representation, continuity, coefficient growth and the two remainder identities.
 
 ## An integer certificate for central vanishing
 

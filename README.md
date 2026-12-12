@@ -1,6 +1,12 @@
 # Birch and Swinnerton–Dyer research in Lean
 
-**How much of an infinite series do we need to identify it?** For two weight-two cusp forms at the same prime level p ≥ 7, Lean proves that agreement through coefficient ⌊(p−5)/6⌋ suffices. This uses the zero at the second cusp. [Proof](BSDPrimeDetermination.lean) · [Illustrated explanation](ETA-BRIDGE.md)
+**Can the missing terms change the sign?** Lean proves that a 64-term polynomial is already below −0.040 at the test point. With the stated series identities and growth bound, all later terms together can move it by at most 0.025. [How this leads to a conditional double zero for 389a1](AXIS-389A1.md)
+
+![The polynomial has negative slope and the conditional error bound keeps the test value negative.](figures/axis-margin.svg)
+
+## How many coefficients determine a form?
+
+For two weight-two cusp forms at the same prime level p ≥ 7, Lean proves that agreement through coefficient ⌊(p−5)/6⌋ suffices. This uses the zero at the second cusp. [Proof](BSDPrimeDetermination.lean) · [Illustrated explanation](ETA-BRIDGE.md)
 
 ![The 64 coefficients at level 389 include one fixed by normalization, 18 prime indices and 45 composite indices.](figures/prime-grid.svg)
 
@@ -60,7 +66,7 @@ xychart-beta
 
 ![Indices grouped into columns by powers of 389. Only the top row needs to match before applying the Euler factor correction.](figures/split-factor.svg)
 
-For `389a1`, Lean checks that an integer combination of 378 Manin and Hecke rows is exactly 290 times the central modular symbol. It constructs the periods from a weight-two cusp form, computes the curve's coefficient at every power of two, and proves that a level-389 weight-two cusp form with matching coefficients would give an entire continuation of the curve's L-series that vanishes at $s=1$. The matching cusp form and an unconditional analytic rank calculation remain to be formalized. An independent rational-interval computation supports the rank bound under the classical newform identification. [Certificate and sign graph](ANALYTIC-389A1.md) · [Period and Euler-factor diagrams](EDGE-PERIODS.md)
+For `389a1`, the [period certificate](ANALYTIC-389A1.md) uses 378 Manin and Hecke rows. Under the exact-level hypothesis the [local correction](SPLIT-CENTRAL.md) preserves all zero multiplicities on the open right half-plane. Lean proves that the [additional series input](Curve389A1SeriesTest.lean) would force exact order two. Both the modularity witness and that series input remain to be constructed. [Period and Euler-factor diagrams](EDGE-PERIODS.md)
 
 ## Local divisibility and saturation
 

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 510" width="1000" height="510" role="img" aria-labelledby="t desc"><title id="t">Why a small tail cannot change the sign</title><desc id="desc">The 64-term polynomial decreases. At 0.4 its value is below negative 0.04. Even an upward error of 0.025 leaves a negative value.</desc><rect width="1000" height="510" rx="18" fill="#f4f7fa"/>
+<text x="40" y="48" font-family="Arial" font-size="31" fill="#183453" font-weight="700" text-anchor="start">How much room is there for the missing terms?</text>
+<text x="40" y="82" font-family="Arial" font-size="20" fill="#183453" font-weight="400" text-anchor="start">389a1   /   The polynomial P uses the first 64 candidate coefficients.</text>
+<path d="M78 136H618" stroke="#c9d6e2" stroke-width="1"/>
+<text x="64" y="142" font-family="Arial" font-size="16" fill="#183453" font-weight="400" text-anchor="end">1</text>
+<path d="M78 193.5H618" stroke="#c9d6e2" stroke-width="1"/>
+<text x="64" y="199.5" font-family="Arial" font-size="16" fill="#183453" font-weight="400" text-anchor="end">0.5</text>
+<path d="M78 251H618" stroke="#526984" stroke-width="2"/>
+<text x="64" y="257" font-family="Arial" font-size="16" fill="#183453" font-weight="400" text-anchor="end">0</text>
+<path d="M78 308.5H618" stroke="#c9d6e2" stroke-width="1"/>
+<text x="64" y="314.5" font-family="Arial" font-size="16" fill="#183453" font-weight="400" text-anchor="end">-0.5</text>
+<path d="M78 366H618" stroke="#c9d6e2" stroke-width="1"/>
+<text x="64" y="372" font-family="Arial" font-size="16" fill="#183453" font-weight="400" text-anchor="end">-1</text>
+<text x="78" y="445" font-family="Arial" font-size="17" fill="#183453" font-weight="400" text-anchor="middle">0</text>
+<text x="222.0" y="445" font-family="Arial" font-size="17" fill="#183453" font-weight="400" text-anchor="middle">0.2</text>
+<text x="366.0" y="445" font-family="Arial" font-size="17" fill="#183453" font-weight="400" text-anchor="middle">0.4</text>
+<text x="510.0" y="445" font-family="Arial" font-size="17" fill="#183453" font-weight="400" text-anchor="middle">0.6</text>
+<text x="618.0" y="445" font-family="Arial" font-size="17" fill="#183453" font-weight="400" text-anchor="middle">0.75</text>
+<text x="648" y="445" font-family="Arial" font-size="18" fill="#183453" font-weight="700" text-anchor="start">q</text>
+<path d="M366 122V419" stroke="#b55c24" stroke-dasharray="5 5" stroke-width="2"/><polyline points="78.0,136.00 81.6,137.16 85.2,138.32 88.8,139.50 92.4,140.69 96.0,141.89 99.6,143.10 103.2,144.32 106.8,145.55 110.4,146.80 114.0,148.05 117.6,149.31 121.2,150.58 124.8,151.86 128.4,153.16 132.0,154.46 135.6,155.77 139.2,157.09 142.8,158.42 146.4,159.75 150.0,161.10 153.6,162.46 157.2,163.82 160.8,165.19 164.4,166.58 168.0,167.97 171.6,169.37 175.2,170.77 178.8,172.19 182.4,173.61 186.0,175.04 189.6,176.49 193.2,177.93 196.8,179.39 200.4,180.85 204.0,182.33 207.6,183.81 211.2,185.29 214.8,186.79 218.4,188.29 222.0,189.80 225.6,191.32 229.2,192.84 232.8,194.38 236.4,195.92 240.0,197.47 243.6,199.02 247.2,200.58 250.8,202.15 254.4,203.73 258.0,205.32 261.6,206.91 265.2,208.51 268.8,210.11 272.4,211.73 276.0,213.35 279.6,214.98 283.2,216.62 286.8,218.26 290.4,219.91 294.0,221.57 297.6,223.23 301.2,224.91 304.8,226.59 308.4,228.28 312.0,229.97 315.6,231.68 319.2,233.39 322.8,235.11 326.4,236.83 330.0,238.57 333.6,240.31 337.2,242.06 340.8,243.82 344.4,245.59 348.0,247.36 351.6,249.15 355.2,250.94 358.8,252.74 362.4,254.55 366.0,256.37 369.6,258.19 373.2,260.03 376.8,261.87 380.4,263.72 384.0,265.59 387.6,267.46 391.2,269.34 394.8,271.23 398.4,273.13 402.0,275.04 405.6,276.97 409.2,278.90 412.8,280.84 416.4,282.79 420.0,284.75 423.6,286.72 427.2,288.71 430.8,290.70 434.4,292.71 438.0,294.72 441.6,296.75 445.2,298.79 448.8,300.84 452.4,302.91 456.0,304.98 459.6,307.07 463.2,309.16 466.8,311.27 470.4,313.40 474.0,315.53 477.6,317.68 481.2,319.84 484.8,322.01 488.4,324.19 492.0,326.38 495.6,328.59 499.2,330.81 502.8,333.04 506.4,335.28 510.0,337.54 513.6,339.80 517.2,342.08 520.8,344.36 524.4,346.66 528.0,348.97 531.6,351.28 535.2,353.61 538.8,355.94 542.4,358.27 546.0,360.62 549.6,362.97 553.2,365.32 556.8,367.67 560.4,370.02 564.0,372.38 567.6,374.73 571.2,377.07 574.8,379.40 578.4,381.73 582.0,384.04 585.6,386.33 589.2,388.60 592.8,390.84 596.4,393.05 600.0,395.23 603.6,397.36 607.2,399.44 610.8,401.47 614.4,403.42 618.0,405.30" stroke="#067975" stroke-width="5" fill="none" stroke-linejoin="round"/><circle cx="366" cy="256.365094109636" r="7" fill="#b55c24" stroke="white" stroke-width="2"/><rect x="663" y="111" width="309" height="339" rx="16" fill="#142f4b"/>
+<text x="381" y="153" font-family="Arial" font-size="18" fill="#9c4718" font-weight="700" text-anchor="start">Test at q = 0.4</text>
+<text x="101" y="373" font-family="Arial" font-size="20" fill="#046962" font-weight="700" text-anchor="start">Slope below −1/3</text>
+<text x="101" y="397" font-family="Arial" font-size="17" fill="#046962" font-weight="400" text-anchor="start">on the entire interval</text>
+<text x="688" y="151" font-family="Arial" font-size="23" fill="white" font-weight="700" text-anchor="start">At the test point</text>
+<text x="688" y="192" font-family="Arial" font-size="17" fill="#cce1ed" font-weight="400" text-anchor="start">Polynomial upper bound</text>
+<text x="688" y="266" font-family="Arial" font-size="17" fill="#cce1ed" font-weight="400" text-anchor="start">Bound on the error*</text>
+<text x="688" y="358" font-family="Arial" font-size="17" fill="#cce1ed" font-weight="400" text-anchor="start">Full series upper bound*</text>
+<text x="688" y="229" font-family="Arial" font-size="32" fill="white" font-weight="700" text-anchor="start">−0.040</text>
+<text x="688" y="302" font-family="Arial" font-size="32" fill="#ffbc82" font-weight="700" text-anchor="start">+0.025</text>
+<text x="688" y="399" font-family="Arial" font-size="32" fill="#89ead4" font-weight="700" text-anchor="start">−0.015</text>
+<path d="M688 322H944" stroke="#547087"/>
+<text x="42" y="487" font-family="Arial" font-size="17" fill="#183453" font-weight="400" text-anchor="start">* Conditional on the series identities and coefficient bound. The polynomial bounds are proved in Lean.</text>
+</svg>

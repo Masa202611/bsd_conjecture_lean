@@ -50,8 +50,12 @@ $$
 For Re(s) > 0 the denominator cannot vanish. At s = 1 the reciprocal of
 the denominator is 389/388. The [period argument](Curve389A1ExactCentral.lean)
 gives F(1) = 0, hence [A(1) = 0](Curve389A1SplitCentral.lean) for any c.
-A zero of the numerator could increase the order. This calculation alone
-does not transfer an exact order from F.
+For an arbitrary c the numerator could introduce a zero. For example,
+taking c = 389 makes it vanish at the center. The [prime-level proof](BSDPrimeFricke.lean)
+forces c to be either 1 or −1 for this normalized eigenform. Thus the
+numerator also stays nonzero for Re(s) > 0. Lean now proves that
+[all zero multiplicities agree](Curve389A1OrderTransfer.lean) throughout
+that half-plane. [How the sign constrains the central order](AXIS-389A1.md)
 
 Finally, if every derivative of A vanished at 1, analyticity would make A
 zero on the connected right half-plane. Uniqueness of the Dirichlet

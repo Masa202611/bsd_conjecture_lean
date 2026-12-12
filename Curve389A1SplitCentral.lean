@@ -37,8 +37,13 @@ def CentralContinuation : Prop :=
   ∃ A : ℂ → ℂ, (∀ s : ℂ, 0 < s.re → DifferentiableAt ℂ A s) ∧
     (∀ s : ℂ, 2 < s.re → LSeriesHasSum curveCoeff s (A s)) ∧ A 1 = 0
 
-theorem central_continuation_of_exact_level (h : ExactLevelData (model ℤ)) :
-    CentralContinuation := by
+theorem split_form_of_exact_level (h : ExactLevelData (model ℤ)) :
+    ∃ (f : CuspForm level389Group 2) (c : ℂ),
+      (qExpansion 1 f).coeff 1 = 1 ∧
+      (∀ n : ℕ, n ≠ 0 → (qExpansion 1 f).coeff (389*n) = c * (qExpansion 1 f).coeff n) ∧
+      ModularForm.L (by decide : (0 : ℤ) < 2) f 1 = 0 ∧
+      ∀ s : ℂ, 2 < s.re → LSeriesHasSum curveCoeff s
+        (splitContinuation 389 c (ModularForm.L (by decide : (0 : ℤ) < 2) f) s) := by
   obtain ⟨N, hs, supp, f, ho, hm, hg, bad, away⟩ :=
     coefficients_away_of_exact_level _ h
   have he := exact_level hs supp
@@ -60,15 +65,21 @@ theorem central_continuation_of_exact_level (h : ExactLevelData (model ℤ)) :
   have hk : (0 : ℤ) < 2 := by decide
   let F := ModularForm.L hk f
   have hzero : F 1 = 0 := central_of_two f ha ht2
-  refine ⟨splitContinuation 389 (a 389) F,
-    splitContinuation_regular prime389 _ (CuspForm.differentiable_L hk f), ?_, ?_⟩
-  · intro s hs
-    apply splitContinuation_series prime389 (by linarith : 0 < s.re)
-      hmul curveCoeff_mul_conductor heq
-    have hsum := CuspForm.hasSum_L hk f (show (2 : ℝ) / 2 + 1 < s.re by norm_num; exact hs)
-    rw [CongruenceSubgroup.strictWidthInfty_Gamma0 389] at hsum
-    simpa only [Complex.ofReal_one, Complex.one_cpow, one_mul] using! hsum
-  · rw [splitContinuation, hzero, mul_zero, zero_div]
+  refine ⟨f, a 389, ho, hmul, hzero, ?_⟩
+  intro s hs
+  apply splitContinuation_series prime389 (by linarith : 0 < s.re)
+    hmul curveCoeff_mul_conductor heq
+  have hsum := CuspForm.hasSum_L hk f (show (2 : ℝ) / 2 + 1 < s.re by norm_num; exact hs)
+  rw [CongruenceSubgroup.strictWidthInfty_Gamma0 389] at hsum
+  simpa only [Complex.ofReal_one, Complex.one_cpow, one_mul] using! hsum
+
+theorem central_continuation_of_exact_level (h : ExactLevelData (model ℤ)) :
+    CentralContinuation := by
+  obtain ⟨f, c, _, _, hzero, hsum⟩ := split_form_of_exact_level h
+  have hk : (0 : ℤ) < 2 := by decide
+  refine ⟨splitContinuation 389 c (ModularForm.L hk f),
+    splitContinuation_regular prime389 _ (CuspForm.differentiable_L hk f), hsum, ?_⟩
+  rw [splitContinuation, hzero, mul_zero, zero_div]
 
 theorem curve_central_of_three (lift : ThreeLift) :
     ∃ A : ℂ → ℂ, (∀ s : ℂ, 0 < s.re → DifferentiableAt ℂ A s) ∧
@@ -78,6 +89,7 @@ theorem curve_central_of_three (lift : ThreeLift) :
 
 #print axioms curveCoeff_two
 #print axioms curveCoeff_mul_conductor
+#print axioms split_form_of_exact_level
 #print axioms central_continuation_of_exact_level
 #print axioms curve_central_of_three
 
