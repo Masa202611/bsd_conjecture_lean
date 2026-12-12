@@ -1,4 +1,4 @@
-"""Regenerate the six diagrams with Python 3 and Pillow (Arial fonts)."""
+"""Regenerate the seven diagrams with Python 3 and Pillow (Arial fonts)."""
 from html import escape
 from math import cos, sin, pi, exp, prod
 from pathlib import Path
@@ -200,3 +200,24 @@ for x, color, text in [(80, TEAL, "1 fixed by normalization"),
     dot(x, 607, 12, color)
     label(x+24, 607, text, 23, INK, True)
 save("prime-grid", "With the Hecke relations, primes determine composites. For example, a(6) = a(2) × a(3).")
+
+start("07     /     THE MISSING FACTOR", "Remove one prime, then put it back",
+      "Group indices by how many times 389 divides them. The first row is shared by both series.")
+label(52, 223, "Power of 389", 20, MUTED, True)
+label(320, 223, "Sample coefficient indices", 20, MUTED, True)
+label(1058, 223, "Curve weight", 20, MUTED, True, "mm")
+for j in range(3):
+    y = 280 + 106*j
+    col = TEAL if j == 0 else BLUE
+    label(110, y, ["None", "Once", "Twice"][j], 24, col, True, "mm")
+    for i in range(4):
+        x = 318 + 174*i
+        if j:
+            line([(x, y-77), (x, y-32)], LINE, 3)
+            line([(x-6, y-39), (x, y-32), (x+6, y-39)], BLUE, 2)
+        line([(x-65, y), (x+65, y)], col, 50)
+        label(x, y, f"{(i+1)*389**j:,}", 22, "white", True, "mm")
+    label(1058, y, ["1", "1 / 389", "1 / 389²"][j], 25, col, True, "mm")
+label(600, 581, "Each step down multiplies the index by 389 and keeps the curve coefficient.", 23, INK, anchor="mm")
+label(600, 626, "Weights are relative to the first row at s = 1. The columns continue indefinitely.", 21, MUTED, anchor="mm")
+save("split-factor", "The geometric factor adds up to 389 / 388 at the center, so it preserves a zero.")

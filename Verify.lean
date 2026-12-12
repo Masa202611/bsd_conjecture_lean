@@ -176,3 +176,24 @@ import BSDConjectureLean
 #print axioms BSD.ElevenA1.normalized_ratio_limit
 #print axioms BSD.ElevenA1.power_eq_one_of_weight_zero
 #print axioms BSD.ElevenA1.eq_eta_of_weight_zero
+
+#print axioms BSD.integral_local_polynomial
+#print axioms BSD.integral_coeff_prime_power
+#print axioms BSD.coefficient_from_prime_divisors
+#print axioms BSD.coefficients_away_of_exact_level
+#print axioms BSD.Curve389A1.map_model
+#print axioms BSD.Curve389A1.splitMultiplicativeReduction_conductor
+#print axioms BSD.Curve389A1.actualLocalPolynomial_conductor
+#print axioms BSD.Curve389A1.actualLFunction_apply_conductor_pow
+#print axioms BSD.mul_prime_of_powers
+#print axioms BSD.hasSum_delete_prime
+#print axioms BSD.summable_restore_split
+#print axioms BSD.split_denominator_ne_zero
+#print axioms BSD.splitContinuation_regular
+#print axioms BSD.splitContinuation_series
+#print axioms BSD.Curve389A1.curveCoeff_two
+#print axioms BSD.Curve389A1.curveCoeff_mul_conductor
+#print axioms BSD.Curve389A1.central_continuation_of_exact_level
+#print axioms BSD.Curve389A1.curve_central_of_three
+#print axioms BSD.central_order_positive_finite
+#print axioms BSD.Curve389A1.positive_finite_order_of_exact_level

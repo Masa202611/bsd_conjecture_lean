@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 740" width="1200" height="740" font-family="Arial, Liberation Sans, sans-serif">
+<title>Remove one prime, then put it back</title>
+<desc>Group indices by how many times 389 divides them. The first row is shared by both series.</desc>
+<rect width="1200" height="740" fill="#F6F9FC"/>
+<text x="52" y="48.46" font-size="19" font-weight="700" text-anchor="start" fill="#007567">07     /     THE MISSING FACTOR</text>
+<text x="50" y="107.94" font-size="41" font-weight="700" text-anchor="start" fill="#142D44">Remove one prime, then put it back</text>
+<text x="52" y="153.16" font-size="24" font-weight="400" text-anchor="start" fill="#425C72">Group indices by how many times 389 divides them. The first row is shared by both series.</text>
+<polyline points="52.00,184.00 1148.00,184.00" stroke="#CDDBE5" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="52" y="229.8" font-size="20" font-weight="700" text-anchor="start" fill="#425C72">Power of 389</text>
+<text x="320" y="229.8" font-size="20" font-weight="700" text-anchor="start" fill="#425C72">Sample coefficient indices</text>
+<text x="1058" y="229.8" font-size="20" font-weight="700" text-anchor="middle" fill="#425C72">Curve weight</text>
+<text x="110" y="288.16" font-size="24" font-weight="700" text-anchor="middle" fill="#007567">None</text>
+<polyline points="253.00,280.00 383.00,280.00" stroke="#007567" stroke-width="50" stroke-linejoin="round" fill="none"/>
+<text x="318" y="287.48" font-size="22" font-weight="700" text-anchor="middle" fill="white">1</text>
+<polyline points="427.00,280.00 557.00,280.00" stroke="#007567" stroke-width="50" stroke-linejoin="round" fill="none"/>
+<text x="492" y="287.48" font-size="22" font-weight="700" text-anchor="middle" fill="white">2</text>
+<polyline points="601.00,280.00 731.00,280.00" stroke="#007567" stroke-width="50" stroke-linejoin="round" fill="none"/>
+<text x="666" y="287.48" font-size="22" font-weight="700" text-anchor="middle" fill="white">3</text>
+<polyline points="775.00,280.00 905.00,280.00" stroke="#007567" stroke-width="50" stroke-linejoin="round" fill="none"/>
+<text x="840" y="287.48" font-size="22" font-weight="700" text-anchor="middle" fill="white">4</text>
+<text x="1058" y="288.5" font-size="25" font-weight="700" text-anchor="middle" fill="#007567">1</text>
+<text x="110" y="394.16" font-size="24" font-weight="700" text-anchor="middle" fill="#2054B9">Once</text>
+<polyline points="318.00,309.00 318.00,354.00" stroke="#CDDBE5" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polyline points="312.00,347.00 318.00,354.00 324.00,347.00" stroke="#2054B9" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<polyline points="253.00,386.00 383.00,386.00" stroke="#2054B9" stroke-width="50" stroke-linejoin="round" fill="none"/>
+<text x="318" y="393.48" font-size="22" font-weight="700" text-anchor="middle" fill="white">389</text>
+<polyline points="492.00,309.00 492.00,354.00" stroke="#CDDBE5" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polyline points="486.00,347.00 492.00,354.00 498.00,347.00" stroke="#2054B9" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<polyline points="427.00,386.00 557.00,386.00" stroke="#2054B9" stroke-width="50" stroke-linejoin="round" fill="none"/>
+<text x="492" y="393.48" font-size="22" font-weight="700" text-anchor="middle" fill="white">778</text>
+<polyline points="666.00,309.00 666.00,354.00" stroke="#CDDBE5" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polyline points="660.00,347.00 666.00,354.00 672.00,347.00" stroke="#2054B9" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<polyline points="601.00,386.00 731.00,386.00" stroke="#2054B9" stroke-width="50" stroke-linejoin="round" fill="none"/>
+<text x="666" y="393.48" font-size="22" font-weight="700" text-anchor="middle" fill="white">1,167</text>
+<polyline points="840.00,309.00 840.00,354.00" stroke="#CDDBE5" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polyline points="834.00,347.00 840.00,354.00 846.00,347.00" stroke="#2054B9" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<polyline points="775.00,386.00 905.00,386.00" stroke="#2054B9" stroke-width="50" stroke-linejoin="round" fill="none"/>
+<text x="840" y="393.48" font-size="22" font-weight="700" text-anchor="middle" fill="white">1,556</text>
+<text x="1058" y="394.5" font-size="25" font-weight="700" text-anchor="middle" fill="#2054B9">1 / 389</text>
+<text x="110" y="500.16" font-size="24" font-weight="700" text-anchor="middle" fill="#2054B9">Twice</text>
+<polyline points="318.00,415.00 318.00,460.00" stroke="#CDDBE5" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polyline points="312.00,453.00 318.00,460.00 324.00,453.00" stroke="#2054B9" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<polyline points="253.00,492.00 383.00,492.00" stroke="#2054B9" stroke-width="50" stroke-linejoin="round" fill="none"/>
+<text x="318" y="499.48" font-size="22" font-weight="700" text-anchor="middle" fill="white">151,321</text>
+<polyline points="492.00,415.00 492.00,460.00" stroke="#CDDBE5" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polyline points="486.00,453.00 492.00,460.00 498.00,453.00" stroke="#2054B9" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<polyline points="427.00,492.00 557.00,492.00" stroke="#2054B9" stroke-width="50" stroke-linejoin="round" fill="none"/>
+<text x="492" y="499.48" font-size="22" font-weight="700" text-anchor="middle" fill="white">302,642</text>
+<polyline points="666.00,415.00 666.00,460.00" stroke="#CDDBE5" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polyline points="660.00,453.00 666.00,460.00 672.00,453.00" stroke="#2054B9" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<polyline points="601.00,492.00 731.00,492.00" stroke="#2054B9" stroke-width="50" stroke-linejoin="round" fill="none"/>
+<text x="666" y="499.48" font-size="22" font-weight="700" text-anchor="middle" fill="white">453,963</text>
+<polyline points="840.00,415.00 840.00,460.00" stroke="#CDDBE5" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polyline points="834.00,453.00 840.00,460.00 846.00,453.00" stroke="#2054B9" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<polyline points="775.00,492.00 905.00,492.00" stroke="#2054B9" stroke-width="50" stroke-linejoin="round" fill="none"/>
+<text x="840" y="499.48" font-size="22" font-weight="700" text-anchor="middle" fill="white">605,284</text>
+<text x="1058" y="500.5" font-size="25" font-weight="700" text-anchor="middle" fill="#2054B9">1 / 389²</text>
+<text x="600" y="588.82" font-size="23" font-weight="400" text-anchor="middle" fill="#142D44">Each step down multiplies the index by 389 and keeps the curve coefficient.</text>
+<text x="600" y="633.14" font-size="21" font-weight="400" text-anchor="middle" fill="#425C72">Weights are relative to the first row at s = 1. The columns continue indefinitely.</text>
+<text x="600" y="702.16" font-size="24" font-weight="700" text-anchor="middle" fill="#142D44">The geometric factor adds up to 389 / 388 at the center, so it preserves a zero.</text>
+</svg>

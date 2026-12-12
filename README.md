@@ -9,7 +9,7 @@ At level 389, normalization and the [Hecke relations](BSDPrimeHeckeTest.lean) re
 > [!IMPORTANT]
 > The general Birch and Swinnerton–Dyer conjecture remains open. [Clay Mathematics Institute](https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/)
 
-The [shared reduction](BSDThreeReduction.lean) isolates a single external lifting hypothesis. Given this hypothesis, Lean proves **rank equality for 11a1** and **central vanishing for a form at level 389**. The hypothesis remains unverified in this build. [Audit and remaining work](EXACT-LEVEL.md)
+The [shared reduction](BSDThreeReduction.lean) isolates a single external lifting hypothesis. Given this hypothesis, Lean proves **rank equality for 11a1** and [**positive finite order at the center for the curve 389a1**](BSDCentralOrder.lean). The hypothesis remains unverified in this build. [Audit and remaining work](EXACT-LEVEL.md)
 
 ## Current status for 11a1
 
@@ -55,6 +55,10 @@ xychart-beta
 | $a_p$ | −2 | −1 | 1 | −2 |
 
 ## Rank two at conductor 389
+
+**New conditional result.** With exact-level modularity, the curve’s own L-series extends to Re(s) > 0 and vanishes at 1 to positive finite order. [Why one unknown coefficient does not block this argument](SPLIT-CENTRAL.md). The exact order two remains a target.
+
+![Indices grouped into columns by powers of 389. Only the top row needs to match before applying the Euler factor correction.](figures/split-factor.svg)
 
 For `389a1`, Lean checks that an integer combination of 378 Manin and Hecke rows is exactly 290 times the central modular symbol. It constructs the periods from a weight-two cusp form, computes the curve's coefficient at every power of two, and proves that a level-389 weight-two cusp form with matching coefficients would give an entire continuation of the curve's L-series that vanishes at $s=1$. The matching cusp form and an unconditional analytic rank calculation remain to be formalized. An independent rational-interval computation supports the rank bound under the classical newform identification. [Certificate and sign graph](ANALYTIC-389A1.md) · [Period and Euler-factor diagrams](EDGE-PERIODS.md)
 

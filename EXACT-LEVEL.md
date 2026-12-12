@@ -71,7 +71,7 @@ The local adapter `threeLiftFromExport` converts the upstream statement to
 the explicit hypothesis `ThreeLift`. The theorem `rank_and_central_of_three`
 then gives rank equality for 11a1 and central vanishing for a weight-two
 form at level 389. Both conclusions remain conditional on the lift. The
-second conclusion alone gives no exact analytic rank for 389a1.
+second conclusion extends to the [actual curve on the right half-plane](SPLIT-CENTRAL.md). Its exact order of vanishing remains open.
 
 ## What has to be verified
 

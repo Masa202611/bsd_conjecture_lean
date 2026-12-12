@@ -154,8 +154,7 @@ and then transfers the witness's full set of trace identities.
 For 389a1, [the central-value argument](Curve389A1ExactCentral.lean)
 uses the point count at 2 to obtain the coefficient −2 and the Hecke
 equation. Given an exact-level witness, it proves the resulting form has
-central L-value zero. This leaves the comparison with the curve at the
-bad prime and the exact order of vanishing open.
+central L-value zero. The [split Euler factor](SPLIT-CENTRAL.md) now transfers this zero to the curve under the same witness. The exact order remains open.
 
 ## What can an imperfect observation determine?
 

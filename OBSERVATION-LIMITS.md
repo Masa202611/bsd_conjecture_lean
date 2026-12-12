@@ -89,4 +89,4 @@ constructing the relevant arithmetic maps and proving their precision.
 No claim about the size of the Tate–Shafarevich group follows from these examples.
 
 [See how a circle explains the level-11 comparison](ETA-BRIDGE.md#why-the-first-coefficient-matters).
-Regenerate all six illustrations with [this script](plot_observation_limits.py).
+Regenerate all seven illustrations with [this script](plot_observation_limits.py).

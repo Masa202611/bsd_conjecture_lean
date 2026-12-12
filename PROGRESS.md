@@ -27,6 +27,10 @@ flowchart TD
 
 Solid arrows show the order of work on `11a1`. The dotted arrows show research directions that require separate arguments.
 
+## 2026-12-12 · Central vanishing for the curve
+
+The [good-prime comparison](BSDIntegralEuler.lean) applies to any integral equation away from its discriminant. For 389a1 the [bad Euler polynomial](Curve389A1BadEuler.lean) is 1 − X. These results transfer central vanishing from the form to the curve under the same exact-level hypothesis. The [order is positive and finite](BSDCentralOrder.lean). The proof covers the open right half-plane and leaves the exact order open. [Diagram and proof guide](SPLIT-CENTRAL.md)
+
 ## 2026-12-12 · Two cusps and finite determination
 
 - [Prime levels](BSDPrimeDetermination.lean). Invariance, holomorphy and two cusp estimates give a finite equality test for weight-two cusp forms. At 389 it uses 64 coefficients, or [18 primes under the Hecke conditions](BSDPrimeHeckeTest.lean). These bounds suffice without a claim of optimality.

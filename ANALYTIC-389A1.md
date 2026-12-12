@@ -10,7 +10,7 @@ The curve $y^2+y=x^3+x^2-2x$ has conductor 389 and known algebraic and analytic 
 
 ## What the exact-level hypothesis gives
 
-With an independent witness for the integral model, [Lean derives](Curve389A1ExactCentral.lean) the level 389 and the Hecke equation at 2. It proves central vanishing for the form. [The finite test](BSDTraceDetermination.lean) can identify any other candidate satisfying the stated Hecke conditions from 18 prime traces. The comparison at 389 and the proof of exact analytic order remain separate tasks.
+With an independent witness for the integral model, [Lean derives](Curve389A1ExactCentral.lean) the level 389 and the Hecke equation at 2. It proves central vanishing for the form. [The finite test](BSDTraceDetermination.lean) can identify any other candidate satisfying the stated Hecke conditions from 18 prime traces. The [Euler correction](SPLIT-CENTRAL.md) proves positive finite order at the center for the curve under the same hypothesis, without a comparison of the two coefficients at 389. Exact order two remains open.
 
 ## An integer certificate for central vanishing
 
