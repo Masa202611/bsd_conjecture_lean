@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 464" width="960" height="464" role="img" aria-labelledby="title desc">
+<title id="title">Five weights can cancel to different orders</title>
+<desc id="desc">Symmetric weights at minus two to two. Both sums vanish. Only the left distribution has zero second moment.</desc>
+<rect width="960" height="464" rx="18" fill="#f4f7fb"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#12283e">
+<text x="35" y="43" font-size="29" fill="#12283e" font-weight="700" text-anchor="start">The same four sign changes, two different orders</text>
+<text x="35" y="73" font-size="18" fill="#12283e" font-weight="400" text-anchor="start">Each bar is a signed weight. Both totals are zero. Now multiply each weight by its distance squared.</text>
+<rect x="32" y="100" width="432" height="337" rx="12" fill="white"/>
+<text x="248" y="134" font-size="23" fill="#12283e" font-weight="700" text-anchor="middle">Order 4</text>
+<rect x="74" y="254" width="40" height="11" rx="3" fill="#086c69"/>
+<text x="94" y="246" font-size="17" fill="#086c69" font-weight="700" text-anchor="middle">+1</text>
+<text x="94" y="368" font-size="16" fill="#52657b" font-weight="400" text-anchor="middle">-2</text>
+<rect x="151" y="265" width="40" height="44" rx="3" fill="#b43e27"/>
+<text x="171" y="330" font-size="17" fill="#b43e27" font-weight="700" text-anchor="middle">-4</text>
+<text x="171" y="368" font-size="16" fill="#52657b" font-weight="400" text-anchor="middle">-1</text>
+<rect x="228" y="199" width="40" height="66" rx="3" fill="#086c69"/>
+<text x="248" y="191" font-size="17" fill="#086c69" font-weight="700" text-anchor="middle">+6</text>
+<text x="248" y="368" font-size="16" fill="#52657b" font-weight="400" text-anchor="middle">0</text>
+<rect x="305" y="265" width="40" height="44" rx="3" fill="#b43e27"/>
+<text x="325" y="330" font-size="17" fill="#b43e27" font-weight="700" text-anchor="middle">-4</text>
+<text x="325" y="368" font-size="16" fill="#52657b" font-weight="400" text-anchor="middle">1</text>
+<rect x="382" y="254" width="40" height="11" rx="3" fill="#086c69"/>
+<text x="402" y="246" font-size="17" fill="#086c69" font-weight="700" text-anchor="middle">+1</text>
+<text x="402" y="368" font-size="16" fill="#52657b" font-weight="400" text-anchor="middle">2</text>
+<path d="M56 265h384" stroke="#6c7989" stroke-width="1.4"/>
+<text x="248" y="408" font-size="21" fill="#12283e" font-weight="700" text-anchor="middle">4 − 4 + 0 − 4 + 4 = 0</text>
+<rect x="496" y="100" width="432" height="337" rx="12" fill="white"/>
+<text x="712" y="134" font-size="23" fill="#12283e" font-weight="700" text-anchor="middle">Order 2</text>
+<rect x="538" y="254" width="40" height="11" rx="3" fill="#086c69"/>
+<text x="558" y="246" font-size="17" fill="#086c69" font-weight="700" text-anchor="middle">+1</text>
+<text x="558" y="368" font-size="16" fill="#52657b" font-weight="400" text-anchor="middle">-2</text>
+<rect x="615" y="265" width="40" height="55" rx="3" fill="#b43e27"/>
+<text x="635" y="341" font-size="17" fill="#b43e27" font-weight="700" text-anchor="middle">-5</text>
+<text x="635" y="368" font-size="16" fill="#52657b" font-weight="400" text-anchor="middle">-1</text>
+<rect x="692" y="177" width="40" height="88" rx="3" fill="#086c69"/>
+<text x="712" y="169" font-size="17" fill="#086c69" font-weight="700" text-anchor="middle">+8</text>
+<text x="712" y="368" font-size="16" fill="#52657b" font-weight="400" text-anchor="middle">0</text>
+<rect x="769" y="265" width="40" height="55" rx="3" fill="#b43e27"/>
+<text x="789" y="341" font-size="17" fill="#b43e27" font-weight="700" text-anchor="middle">-5</text>
+<text x="789" y="368" font-size="16" fill="#52657b" font-weight="400" text-anchor="middle">1</text>
+<rect x="846" y="254" width="40" height="11" rx="3" fill="#086c69"/>
+<text x="866" y="246" font-size="17" fill="#086c69" font-weight="700" text-anchor="middle">+1</text>
+<text x="866" y="368" font-size="16" fill="#52657b" font-weight="400" text-anchor="middle">2</text>
+<path d="M520 265h384" stroke="#6c7989" stroke-width="1.4"/>
+<text x="712" y="408" font-size="21" fill="#12283e" font-weight="700" text-anchor="middle">4 − 5 + 0 − 5 + 4 = −2</text>
+</g></svg>

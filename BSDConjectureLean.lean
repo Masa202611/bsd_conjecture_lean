@@ -19,3 +19,5 @@ public import ElevenA1OneSample
 public import ElevenA1PhaseConstruction
 public import BSDCentralOrder
 public import Curve389A1SeriesTest
+public import BSDFiveMasses
+public import Curve501029A1Series

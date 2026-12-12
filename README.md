@@ -1,5 +1,11 @@
 # Birch and Swinnerton–Dyer research in Lean
 
+**Can four sign changes distinguish order two from order four?** Both examples below balance at the center. Only one still balances when distance gets squared. [Explore the five-weight example and the conditional test for 501029.a1](ORDER-501029.md)
+
+![Two symmetric patterns have the same signs but different second moments.](figures/five-masses.svg)
+
+## A single crossing at level 389
+
 **Can the missing terms change the sign?** Lean proves that a 64-term polynomial is already below −0.040 at the test point. With the stated series identities and growth bound, all later terms together can move it by at most 0.025. [How this leads to a conditional double zero for 389a1](AXIS-389A1.md)
 
 ![The polynomial has negative slope and the conditional error bound keeps the test value negative.](figures/axis-margin.svg)

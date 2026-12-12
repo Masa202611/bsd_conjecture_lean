@@ -27,6 +27,10 @@ flowchart TD
 
 Solid arrows show the order of work on `11a1`. The dotted arrows show research directions that require separate arguments.
 
+## 2026-12-13 · Two crossings and the missing second derivative
+
+[The general reflection bound](BSDFrickeFiniteSigns.lean) pairs any finite set of cuts. [Five weights](BSDFiveMasses.lean) show why even symmetry and four sign changes can leave an order-two zero. For 501029.a1, [the series reduction](Curve501029A1Series.lean) includes a proved coefficient bound and a uniform 0.001 tail budget. The Python checker covers twelve subintervals. The series identification and finite inequalities remain Lean hypotheses. [Graph, exact statements and remaining work](ORDER-501029.md)
+
 ## 2026-12-13 · From a prime-level sign to a double-zero test
 
 The [prime-level functional equation](BSDPrimeFunctionalEquation.lean) leads to a [parity test](BSDPrimeParity.lean) at every finite central order. The split correction [preserves multiplicities](BSDSplitOrder.lean) on the open right half-plane. For 389a1 the fixed point supplies the positive sign under the series conditions. A [64-term polynomial](Curve389A1Polynomial.lean) and a [tail estimate](BSDTail64.lean) give a [conditional order-two theorem](Curve389A1SeriesTest.lean). The exact-level witness and the identification and growth of the series remain open in this build. [Illustrated explanation](AXIS-389A1.md)
