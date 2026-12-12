@@ -10,3 +10,5 @@ repos/
 *.pem
 .DS_Store
 Thumbs.db
+
+figures/*.png

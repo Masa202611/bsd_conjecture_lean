@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 740" width="1200" height="740" font-family="Arial, Liberation Sans, sans-serif">
+<title>Twelve possible directions, one choice</title>
+<desc>Each dot marks an angle. Multiply that angle by 12 and it lands on the rightmost dot.</desc>
+<rect width="1200" height="740" fill="#F6F9FC"/>
+<text x="52" y="48.46" font-size="19" font-weight="700" text-anchor="start" fill="#007567">03     /     LEVEL 11</text>
+<text x="50" y="107.94" font-size="41" font-weight="700" text-anchor="start" fill="#142D44">Twelve possible directions, one choice</text>
+<text x="52" y="153.16" font-size="24" font-weight="400" text-anchor="start" fill="#425C72">Each dot marks an angle. Multiply that angle by 12 and it lands on the rightmost dot.</text>
+<polyline points="52.00,184.00 1148.00,184.00" stroke="#CDDBE5" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="294.00" cy="421.00" r="175" fill="white" stroke="#CDDBE5" stroke-width="2"/>
+<polyline points="294.00,421.00 469.00,421.00" stroke="#007567" stroke-width="5" stroke-linejoin="round" fill="none"/>
+<circle cx="469.00" cy="421.00" r="13" fill="#007567" stroke="white" stroke-width="2"/>
+<polyline points="294.00,421.00 445.55,333.50" stroke="#CDDBE5" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="445.55" cy="333.50" r="9" fill="#2054B9" stroke="white" stroke-width="2"/>
+<polyline points="294.00,421.00 381.50,269.45" stroke="#CDDBE5" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="381.50" cy="269.45" r="9" fill="#2054B9" stroke="white" stroke-width="2"/>
+<polyline points="294.00,421.00 294.00,246.00" stroke="#CDDBE5" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="294.00" cy="246.00" r="9" fill="#2054B9" stroke="white" stroke-width="2"/>
+<polyline points="294.00,421.00 206.50,269.45" stroke="#CDDBE5" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="206.50" cy="269.45" r="9" fill="#2054B9" stroke="white" stroke-width="2"/>
+<polyline points="294.00,421.00 142.45,333.50" stroke="#CDDBE5" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="142.45" cy="333.50" r="9" fill="#2054B9" stroke="white" stroke-width="2"/>
+<polyline points="294.00,421.00 119.00,421.00" stroke="#CDDBE5" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="119.00" cy="421.00" r="9" fill="#2054B9" stroke="white" stroke-width="2"/>
+<polyline points="294.00,421.00 142.45,508.50" stroke="#CDDBE5" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="142.45" cy="508.50" r="9" fill="#2054B9" stroke="white" stroke-width="2"/>
+<polyline points="294.00,421.00 206.50,572.55" stroke="#CDDBE5" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="206.50" cy="572.55" r="9" fill="#2054B9" stroke="white" stroke-width="2"/>
+<polyline points="294.00,421.00 294.00,596.00" stroke="#CDDBE5" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="294.00" cy="596.00" r="9" fill="#2054B9" stroke="white" stroke-width="2"/>
+<polyline points="294.00,421.00 381.50,572.55" stroke="#CDDBE5" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="381.50" cy="572.55" r="9" fill="#2054B9" stroke="white" stroke-width="2"/>
+<polyline points="294.00,421.00 445.55,508.50" stroke="#CDDBE5" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<circle cx="445.55" cy="508.50" r="9" fill="#2054B9" stroke="white" stroke-width="2"/>
+<circle cx="294.00" cy="421.00" r="5" fill="#142D44" stroke="none" stroke-width="2"/>
+<text x="494" y="429.5" font-size="25" font-weight="700" text-anchor="start" fill="#007567">+1</text>
+<text x="99" y="428.48" font-size="22" font-weight="400" text-anchor="end" fill="#425C72">-1</text>
+<text x="579" y="254.18" font-size="27" font-weight="700" text-anchor="start" fill="#007567">1   Both ends are controlled</text>
+<text x="581" y="295.82" font-size="23" font-weight="400" text-anchor="start" fill="#142D44">The powered ratio is modular and</text>
+<text x="581" y="327.82" font-size="23" font-weight="400" text-anchor="start" fill="#142D44">bounded at every cusp, so it is constant.</text>
+<text x="579" y="396.18" font-size="27" font-weight="700" text-anchor="start" fill="#007567">2   Continuity fixes a direction</text>
+<text x="581" y="437.82" font-size="23" font-weight="400" text-anchor="start" fill="#142D44">Once the twelfth power is always 1,</text>
+<text x="581" y="469.82" font-size="23" font-weight="400" text-anchor="start" fill="#142D44">the ratio cannot jump between dots.</text>
+<text x="579" y="538.18" font-size="27" font-weight="700" text-anchor="start" fill="#007567">3   The first coefficient picks +1</text>
+<text x="581" y="579.82" font-size="23" font-weight="400" text-anchor="start" fill="#142D44">Near the cusp the ratio tends to +1.</text>
+<text x="581" y="611.82" font-size="23" font-weight="400" text-anchor="start" fill="#142D44">It must stay there everywhere.</text>
+<text x="600" y="702.16" font-size="24" font-weight="700" text-anchor="middle" fill="#142D44">The green point means every normalized level-11 weight-two cusp form equals the eta product.</text>
+</svg>

@@ -39,7 +39,7 @@ For $y^2+y=x^3-x^2-10x-20$, all four affine pairs in $\mathbb F_2^2$ satisfy the
 | 5 | 5 | 1 | $1-T+5T^2$ |
 | 7 | 10 | −2 | $1+2T+7T^2$ |
 
-Lean computes the discriminant $-11^5$, counts the affine solutions on $z=1$, and shows that the nonzero solutions on $z=0$ all represent $(0:1:0)$. At the bad prime 11, translating the singular point $(5,5)$ gives $(v-5u)(v+5u)-u^3=0$ with two distinct tangent directions. The local polynomials in the table come from the point counts. Connecting them to `WeierstrassCurve.localPolynomial` still requires a comparison with reduction of the local minimal model. A finite sample of local values also leaves open the analytic continuation near $s=1$. [Local calculations in Lean](ElevenA1Local.lean) · [Mathlib local polynomials](https://leanprover-community.github.io/mathlib4_docs/Mathlib/AlgebraicGeometry/EllipticCurve/LFunction.html)
+Lean computes the discriminant $-11^5$, counts the affine solutions on $z=1$, and shows that the nonzero solutions on $z=0$ all represent $(0:1:0)$. At the bad prime 11, translating the singular point $(5,5)$ gives $(v-5u)(v+5u)-u^3=0$ with two distinct tangent directions. The local polynomials in the table come from the point counts. The comparison with Mathlib’s local minimal model is now proved at [good primes](ElevenA1GoodEuler.lean) and [at 11](ElevenA1ActualEuler.lean). A finite sample of local values also leaves open the analytic continuation near $s=1$. [Local calculations in Lean](ElevenA1Local.lean) · [Mathlib local polynomials](https://leanprover-community.github.io/mathlib4_docs/Mathlib/AlgebraicGeometry/EllipticCurve/LFunction.html)
 
 ## 2. Established methods and their limits
 

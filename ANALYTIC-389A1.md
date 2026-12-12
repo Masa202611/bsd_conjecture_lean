@@ -8,6 +8,10 @@ The curve $y^2+y=x^3+x^2-2x$ has conductor 389 and known algebraic and analytic 
 | What forces the central period to vanish? | Lean checks a finite integer identity of Manin and Hecke rows. A primitive of a Hecke eigenfunction supplies the endpoint relations once its vertical cusp limits and edge pairing are given. [Integer certificate](Curve389A1PeriodCertificate.lean) · [Cusp-limit proof](Curve389A1CuspLimits.lean) |
 | Why can the analytic rank be at most two? | Exact rational arithmetic checks that the normalized $q$-series quotient crosses zero once on the relevant half of the imaginary axis. Lean proves an upper-bound theorem for a kernel satisfying the sign and Fricke hypotheses. [Arithmetic check](check_389a1_q_sign.py) · [Upper-bound theorem](Curve389A1MellinBound.lean) |
 
+## What the exact-level hypothesis gives
+
+With an independent witness for the integral model, [Lean derives](Curve389A1ExactCentral.lean) the level 389 and the Hecke equation at 2. It proves central vanishing for the form. [The finite test](BSDTraceDetermination.lean) can identify any other candidate satisfying the stated Hecke conditions from 18 prime traces. The comparison at 389 and the proof of exact analytic order remain separate tasks.
+
 ## An integer certificate for central vanishing
 
 Each Manin symbol encodes an oriented path between rational cusps. A period records the integral along that path. Relations describe changes of path under modular symmetries and Hecke operators. The central symbol $e_{389}$ represents $\{0,\infty\}$, and the relevant Hecke relation is $T_2+2$ because the target eigenvalue is $a_2=-2$. [Modular symbols and Hecke action](https://wstein.org/books/modform/modform/weight_two.html)

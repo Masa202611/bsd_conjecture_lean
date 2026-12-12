@@ -1,11 +1,17 @@
 # Birch and Swinnerton–Dyer research in Lean
 
-**Lean 4 verifies algebraic rank zero for the elliptic curve `11a1`. For the known rank-two curve `389a1`, Lean checks the integer certificate for its central modular symbol.**
+**How much of an infinite series do we need to identify it?** For two weight-two cusp forms at the same prime level p ≥ 7, Lean proves that agreement through coefficient ⌊(p−5)/6⌋ suffices. This uses the zero at the second cusp. [Proof](BSDPrimeDetermination.lean) · [Illustrated explanation](ETA-BRIDGE.md)
+
+![The 64 coefficients at level 389 include one fixed by normalization, 18 prime indices and 45 composite indices.](figures/prime-grid.svg)
+
+At level 389, normalization and the [Hecke relations](BSDPrimeHeckeTest.lean) reduce the comparison to the 18 blue circles. For example, the sixth coefficient is the product of the second and third. The comparison starts with two cusp forms. It cannot establish that a curve has a corresponding form.
 
 > [!IMPORTANT]
 > The general Birch and Swinnerton–Dyer conjecture remains open. [Clay Mathematics Institute](https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/)
 
-## Current status
+The [shared reduction](BSDThreeReduction.lean) isolates a single external lifting hypothesis. Given this hypothesis, Lean proves **rank equality for 11a1** and **central vanishing for a form at level 389**. The hypothesis remains unverified in this build. [Audit and remaining work](EXACT-LEVEL.md)
+
+## Current status for 11a1
 
 The curve is Cremona `11a1`, labeled `11.a2` in the LMFDB. [Curve data](https://www.lmfdb.org/EllipticCurve/Q/11/a/2)
 
@@ -16,7 +22,7 @@ $$
 | Question | Status |
 | --- | --- |
 | How many independent rational points are there? | **Lean proves algebraic rank zero.** Every rational point is twice another rational point, and the point group is finitely generated. [Theorem](ElevenA1Rank.lean) · [Proof guide](DESCENT-11A1.md) |
-| Is the central value positive? | **Lean proves a positive lower bound for the eta product's Mellin transform at $s=1$.** The formal identification with the newform and the curve’s L-function is open. [Analytic proof and decay graph](ANALYTIC-11A1.md) |
+| Is the central value positive? | **Lean proves a positive lower bound for the eta product's Mellin transform at $s=1$.** Lean identifies every normalized weight-two cusp form at level 11 with the eta product. The curve still needs an exact-level modularity witness. [Analytic proof and decay graph](ANALYTIC-11A1.md) |
 | What about general BSD? | Rank equality over the rational numbers, finiteness of the Tate–Shafarevich group, and the leading coefficient formula are research goals. [Progress log](PROGRESS.md) |
 
 ```mermaid
@@ -26,7 +32,9 @@ flowchart LR
     H --> R["Algebraic rank zero<br/>Verified in Lean"]
     E --> Q["Eta product on the imaginary axis"]
     Q --> I["Mellin transform at 1 is positive<br/>Verified in Lean"]
-    I -.-> L["Identify the curve's central L-value<br/>Work in progress"]
+    I --> L["Conditional rank equality"]
+    R --> L
+    M["Open · exact-level witness for 11a1"] -.-> L
 ```
 
 ### Count points over finite fields
@@ -53,6 +61,12 @@ For `389a1`, Lean checks that an integer combination of 378 Manin and Hecke rows
 ## Local divisibility and saturation
 
 Lean proves that restriction with a trace reflects divisibility by $n$ when the trace degree is coprime to $n$. A separate theorem shows how a family of local tests can certify saturation of a subgroup of an abelian group. At the good prime 19 of `389a1`, the two points $(0,0)$ and $(1,0)$ have the same triple after reduction, so the test modulo five detects the sum of their coefficients. Its kernel in the coefficient lattice has index five. [General theorems and an illustrated example](LOCAL-TORSION.md)
+
+### More finite tests
+
+- [Three finite certificates](FINITE-CERTIFICATES.md) cover eta coefficients, complementary local reductions, and a bound on Mellin vanishing.
+- [What observations can distinguish](OBSERVATION-LIMITS.md) explains the accuracy needed for recovery and shows when a second test adds information.
+- [From prime coefficients to every good trace](BSDTraceDetermination.lean) requires an independent modularity witness.
 
 ## Build and verify
 

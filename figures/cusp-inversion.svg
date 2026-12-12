@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 740" width="1200" height="740" font-family="Arial, Liberation Sans, sans-serif">
+<title>One change of view brings zero into reach</title>
+<desc>On the vertical axis, inversion pairs each height with its reciprocal. Match the shapes on the two scales.</desc>
+<rect width="1200" height="740" fill="#F6F9FC"/>
+<text x="52" y="48.46" font-size="19" font-weight="700" text-anchor="start" fill="#007567">05     /     TWO CUSPS</text>
+<text x="50" y="107.94" font-size="41" font-weight="700" text-anchor="start" fill="#142D44">One change of view brings zero into reach</text>
+<text x="52" y="153.16" font-size="24" font-weight="400" text-anchor="start" fill="#425C72">On the vertical axis, inversion pairs each height with its reciprocal. Match the shapes on the two scales.</text>
+<polyline points="52.00,184.00 1148.00,184.00" stroke="#CDDBE5" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="120" y="233.18" font-size="27" font-weight="700" text-anchor="start" fill="#142D44">Toward infinity</text>
+<polyline points="185.00,275.00 185.00,602.00" stroke="#425C72" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polyline points="155.00,602.00 420.00,602.00" stroke="#425C72" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="159" y="608.46" font-size="19" font-weight="400" text-anchor="end" fill="#425C72">0</text>
+<circle cx="185.00" cy="524.00" r="10" fill="#2054B9" stroke="none" stroke-width="2"/>
+<text x="215" y="531.82" font-size="23" font-weight="700" text-anchor="start" fill="#2054B9">Height 1</text>
+<polyline points="176.00,437.00 194.00,437.00 194.00,455.00 176.00,455.00 176.00,437.00" stroke="#BB4223" stroke-width="5" stroke-linejoin="round" fill="none"/>
+<text x="215" y="453.82" font-size="23" font-weight="700" text-anchor="start" fill="#BB4223">Height 2</text>
+<polyline points="185.00,278.00 197.00,300.00 173.00,300.00 185.00,278.00" stroke="#007567" stroke-width="5" stroke-linejoin="round" fill="none"/>
+<text x="215" y="297.82" font-size="23" font-weight="700" text-anchor="start" fill="#007567">Height 4</text>
+<text x="702" y="233.18" font-size="27" font-weight="700" text-anchor="start" fill="#142D44">Toward zero</text>
+<polyline points="767.00,275.00 767.00,602.00" stroke="#425C72" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<polyline points="737.00,602.00 1002.00,602.00" stroke="#425C72" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="741" y="608.46" font-size="19" font-weight="400" text-anchor="end" fill="#425C72">0</text>
+<circle cx="767.00" cy="290.00" r="10" fill="#2054B9" stroke="none" stroke-width="2"/>
+<text x="797" y="297.82" font-size="23" font-weight="700" text-anchor="start" fill="#2054B9">Height 1</text>
+<polyline points="758.00,437.00 776.00,437.00 776.00,455.00 758.00,455.00 758.00,437.00" stroke="#BB4223" stroke-width="5" stroke-linejoin="round" fill="none"/>
+<text x="797" y="453.82" font-size="23" font-weight="700" text-anchor="start" fill="#BB4223">Height 0.5</text>
+<polyline points="767.00,512.00 779.00,534.00 755.00,534.00 767.00,512.00" stroke="#007567" stroke-width="5" stroke-linejoin="round" fill="none"/>
+<text x="797" y="531.82" font-size="23" font-weight="700" text-anchor="start" fill="#007567">Height 0.25</text>
+<text x="498" y="390.84" font-size="26" font-weight="700" text-anchor="middle" fill="#142D44">Inversion</text>
+<text x="498" y="432.82" font-size="23" font-weight="700" text-anchor="middle" fill="#007567">4 becomes 1/4</text>
+<text x="498" y="470.82" font-size="23" font-weight="700" text-anchor="middle" fill="#BB4223">2 becomes 1/2</text>
+<text x="600" y="649.8" font-size="20" font-weight="400" text-anchor="middle" fill="#425C72">The right scale is magnified four times.</text>
+<text x="600" y="702.16" font-size="24" font-weight="700" text-anchor="middle" fill="#142D44">A bound high on the left can control the ratio near zero after the change of coordinates.</text>
+</svg>

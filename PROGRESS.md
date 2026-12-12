@@ -7,7 +7,7 @@ flowchart TD
     A["Verified in Lean<br/>11a1 point counts and local factors"]
     G["Verified in Lean<br/>Positive eta-product Mellin value at 1"]
     J["Verified in Lean<br/>11a1 algebraic rank zero"]
-    B["Rank equality for 11a1<br/>Identify the integral with the curve's L-value"]
+    B["Rank equality for 11a1<br/>Supply the exact-level modularity witness"]
     C["Known rank-zero and rank-one theorems"]
     D["Research direction<br/>New rank-two and higher families"]
     E["General rank equality over the rationals"]
@@ -26,6 +26,14 @@ flowchart TD
 ```
 
 Solid arrows show the order of work on `11a1`. The dotted arrows show research directions that require separate arguments.
+
+## 2026-12-12 · Two cusps and finite determination
+
+- [Prime levels](BSDPrimeDetermination.lean). Invariance, holomorphy and two cusp estimates give a finite equality test for weight-two cusp forms. At 389 it uses 64 coefficients, or [18 primes under the Hecke conditions](BSDPrimeHeckeTest.lean). These bounds suffice without a claim of optimality.
+- [11a1](ETA-BRIDGE.md). Both cusp bounds and all eta coefficients are now derived for a normalized form. The [rank theorem](ElevenA1ArithmeticInput.lean) assumes exact-level arithmetic data.
+- [389a1](Curve389A1ExactCentral.lean). The exact-level input gives a form with vanishing central value. The [paired local reductions](Curve389A1PairedReduction.lean) test complementary directions modulo five.
+- [Shared input](EXACT-LEVEL.md). Both models pass a projective test modulo two. The conditional lift uses the branch at three. The external proof has not been checked end to end here.
+- [Observation limits](OBSERVATION-LIMITS.md) and [finite sign tests](FINITE-CERTIFICATES.md) give separate criteria for recovery and analytic upper bounds.
 
 | Checkpoint | Evidence required | Status and significance |
 | --- | --- | --- |
