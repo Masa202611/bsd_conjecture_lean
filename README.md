@@ -4,6 +4,10 @@
 
 ![Two symmetric patterns have the same signs but different second moments.](figures/five-masses.svg)
 
+## Three sample corrections and a real interval test
+
+[Compare two curves on the same grid](GRID-APPROXIMATION.md). Lean constructs a fourth difference and proves an arbitrary-order boundary formula. [The lower bound](SCALE-DIFFERENCES.md) needs control at every positive tolerance. The numerical experiment reaches a finite tolerance. On the upper-bound side, nine real interval certificates suffice for the five sign conditions.
+
 ## A single crossing at level 389
 
 **Can the missing terms change the sign?** Lean proves that a 64-term polynomial is already below −0.040 at the test point. With the stated series identities and growth bound, all later terms together can move it by at most 0.025. [How this leads to a conditional double zero for 389a1](AXIS-389A1.md)

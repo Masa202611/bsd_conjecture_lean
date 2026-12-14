@@ -23,17 +23,17 @@ def require(test, message):
         raise ValueError(message)
 
 
-def coefficients():
-    # Check the discriminant before using good reduction for every p <= M.
+def coefficients(limit=M):
+    # Check the discriminant before using good reduction for every p <= limit.
     b2, b4, b6, b8 = 4, -144, 841, 841 - 72**2
     delta = -b2**2*b8 - 8*b4**3 - 27*b6**2 + 9*b2*b4*b6
-    require(delta == N and M < N, "wrong model or cutoff")
-    spf = [0] * (M + 1)
+    require(delta == N and limit < N, "wrong model or cutoff")
+    spf = [0] * (limit + 1)
     a = [0, 1]
-    for n in range(2, M + 1):
+    for n in range(2, limit + 1):
         if not spf[n]:
             require(N % n != 0, "bad prime in prefix")
-            for i in range(n, M + 1, n):
+            for i in range(n, limit + 1, n):
                 if not spf[i]:
                     spf[i] = n
             counts = [0] * n

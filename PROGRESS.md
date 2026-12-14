@@ -27,6 +27,10 @@ flowchart TD
 
 Solid arrows show the order of work on `11a1`. The dotted arrows show research directions that require separate arguments.
 
+## 2026-12-14 · Corrected grids and nine real windows
+
+[From log moments to scale differences](SCALE-DIFFERENCES.md) gives a conditional lower bound for arbitrary order. [Finite grids](GRID-APPROXIMATION.md) provide explicit primitives, a control at level 389 and a finite error budget at level 501029. Lean checks the construction and the implication from nine signed windows to the five margins. The compressed Python test uses 154 prime traces and 2,100 Horner updates, with a separate full-prefix audit. The concrete certificates, modular identifications and all-tolerances estimate remain open in Lean.
+
 ## 2026-12-13 · Two crossings and the missing second derivative
 
 [The general reflection bound](BSDFrickeFiniteSigns.lean) pairs any finite set of cuts. [Five weights](BSDFiveMasses.lean) show why even symmetry and four sign changes can leave an order-two zero. For 501029.a1, [the series reduction](Curve501029A1Series.lean) includes a proved coefficient bound and a uniform 0.001 tail budget. The Python checker covers twelve subintervals. The series identification and finite inequalities remain Lean hypotheses. [Graph, exact statements and remaining work](ORDER-501029.md)
