@@ -27,6 +27,10 @@ flowchart TD
 
 Solid arrows show the order of work on `11a1`. The dotted arrows show research directions that require separate arguments.
 
+## 2026-12-18 · Uncertain coefficients and finite resolution
+
+[Two signed lists](BSDHornerEnvelope.lean) control values and slopes of a single polynomial. The [two-ordinate bound](BSDTraceEnvelope.lean) includes characteristic two. The [numerical comparison](PRIME-ENVELOPES.md) uses 152 primes and independent packed point counts. A separate [model theorem](BSDPhaseResolution.lean) distinguishes a finite observation limit from a threshold crossed infinitely often. Concrete score inputs and the analytic identification of that model remain outside the formal results.
+
 ## 2026-12-14 · Corrected grids and nine real windows
 
 [From log moments to scale differences](SCALE-DIFFERENCES.md) gives a conditional lower bound for arbitrary order. [Finite grids](GRID-APPROXIMATION.md) provide explicit primitives, a control at level 389 and a finite error budget at level 501029. Lean checks the construction and the implication from nine signed windows to the five margins. The compressed Python test uses 154 prime traces and 2,100 Horner updates, with a separate full-prefix audit. The concrete certificates, modular identifications and all-tolerances estimate remain open in Lean.

@@ -24,3 +24,5 @@ public import Curve501029A1Series
 public import BSDScaleObstruction
 public import BSDGridBounds
 public import Curve501029A1Windows
+public import BSDHornerEnvelope
+public import BSDPhaseResolution

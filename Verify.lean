@@ -321,3 +321,17 @@ import BSDConjectureLean
 #print axioms BSD.Grid.fourth_difference
 #print axioms BSD.Curve501029A1.Window.sound
 #print axioms BSD.Curve501029A1.nine_windows
+#print axioms BSD.Horner.value_opposite
+#print axioms BSD.Horner.weights_mono
+#print axioms BSD.Horner.slope_mono
+#print axioms BSD.Curve501029A1.Pass.window
+#print axioms BSD.Curve501029A1.Scores.margins
+#print axioms BSD.Curve501029A1.prime_multiple
+#print axioms BSD.Curve501029A1.envelope_reduction
+#print axioms BSD.two_ordinates
+#print axioms BSD.affineCount_le_twice
+#print axioms BSD.trace_envelope
+#print axioms BSD.multiple_envelope
+#print axioms BSD.Phase.finite_gap
+#print axioms BSD.Phase.finite_ambiguity
+#print axioms BSD.Phase.threshold
