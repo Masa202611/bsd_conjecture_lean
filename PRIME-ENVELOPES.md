@@ -94,5 +94,5 @@ ambiguity, the first gap estimate and the conditional threshold theorem.
 actual completed L-function requires additional analytic estimates.
 The model alone provides no zero locations. [The prime cap theorem](SERIES-ASSEMBLY.md)
 now constructs the two coefficient comparisons for the same form. The
-exact-level witness, concrete trace table, nine scores and exact central
+[trace table](TRACE-TABLE.md) is verified. The exact-level witness, nine scores and exact central
 vanishing conditions remain open in Lean.

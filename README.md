@@ -6,7 +6,7 @@
 
 ## Can 152 prime counts control 5,000 terms?
 
-[From prime traces to an order bound](SERIES-ASSEMBLY.md) explains how Lean constructs the real series and both coefficient bounds from the same form. The exact-level witness, concrete trace table and nine scores remain inputs. Exact order four also needs two vanishing identities.
+[From prime traces to an order bound](SERIES-ASSEMBLY.md) explains how Lean constructs the real series and both coefficient bounds from the same form. Lean verifies [the entire table of 152 prime traces](TRACE-TABLE.md). The exact-level witness and nine scores remain inputs. Exact order four also needs two vanishing identities.
 
 ## Three sample corrections and a real interval test
 

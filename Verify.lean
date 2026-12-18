@@ -350,3 +350,8 @@ import BSDConjectureLean
 #print axioms BSD.PrimeCap.sandwich
 #print axioms BSD.PrimeCap.compare_prefix
 #print axioms BSD.Curve501029A1.cap_reduction
+#print axioms BSD.EquiJoin.count_matches
+#print axioms BSD.Curve501029A1.table_counts
+#print axioms BSD.Curve501029A1.count_affine
+#print axioms BSD.Curve501029A1.trace_table
+#print axioms BSD.Curve501029A1.table_reduction

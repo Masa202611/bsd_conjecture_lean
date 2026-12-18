@@ -2,12 +2,12 @@
 
 How much of a modular form must we know to count its sign changes?
 For [501029.a1](https://www.lmfdb.org/EllipticCurve/Q/501029/a/1), one
-route to the upper bound now takes three inputs in Lean.
+route to the upper bound started with three inputs. [The table reduction](Curve501029A1TraceTable.lean) now supplies the second in Lean.
 
 | Input to [cap_reduction](BSDPrimeCap.lean) | Status at cap 881 |
 | --- | --- |
 | An exact-level modularity witness for the model | Open |
-| A table matching the curve trace at every prime through 881 | 152 entries checked in Python |
+| A table matching the curve trace at every prime through 881 | [All 152 entries proved in Lean](TRACE-TABLE.md) |
 | Nine integer scores above 10 on the generated columns | Minimum 68 in Python |
 
 The theorem also checks the range conditions on the cap, here

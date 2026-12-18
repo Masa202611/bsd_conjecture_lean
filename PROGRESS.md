@@ -27,6 +27,10 @@ flowchart TD
 
 Solid arrows show the order of work on `11a1`. The dotted arrows show research directions that require separate arguments.
 
+## 2026-12-18 · All 152 prime traces verified
+
+[Digit extraction](TRACE-TABLE.md) counts equal keys in two finite sets and applies to the model for 501029.a1. The kernel verifies coverage, each row and the link to the geometric trace. The new order reduction takes the exact-level witness and the nine scores. The aggregate audit covers 351 declarations. An independent enumerator checks 35,075,443 pairs.
+
 ## 2026-12-18 · Uncertain coefficients and finite resolution
 
 **2026-12-18.** [The prime cap reduction](SERIES-ASSEMBLY.md) combines integrality including the level prime, termwise differentiation, the imaginary-axis expansion and a largest-prime-factor split. Lean derives the two list comparisons from the prime traces. Python independently reconstructs all 5,000 pairs at caps 71, 877 and 881. Only the last passes all nine tests. The aggregate audit now covers 346 declarations.

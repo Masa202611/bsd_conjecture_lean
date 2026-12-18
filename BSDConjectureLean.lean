@@ -27,3 +27,4 @@ public import Curve501029A1Windows
 public import BSDHornerEnvelope
 public import BSDPhaseResolution
 public import BSDPrimeCap
+public import Curve501029A1TraceTable
