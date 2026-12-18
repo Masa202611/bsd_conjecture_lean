@@ -92,7 +92,7 @@ ambiguity, the first gap estimate and the conditional threshold theorem.
 
 **Open inputs.** Identifying such observations with an expansion of the
 actual completed L-function requires additional analytic estimates.
-The model alone provides no zero locations. The concrete 5000 coefficient
-bounds and score computations above are checked in Python. Constructing
-them in Lean for the same form as the [series reduction](Curve501029A1Series.lean)
-and proving the exact central vanishing conditions remain open here.
+The model alone provides no zero locations. [The prime cap theorem](SERIES-ASSEMBLY.md)
+now constructs the two coefficient comparisons for the same form. The
+exact-level witness, concrete trace table, nine scores and exact central
+vanishing conditions remain open in Lean.

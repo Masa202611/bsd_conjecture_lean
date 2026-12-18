@@ -29,6 +29,8 @@ Solid arrows show the order of work on `11a1`. The dotted arrows show research d
 
 ## 2026-12-18 · Uncertain coefficients and finite resolution
 
+**2026-12-18.** [The prime cap reduction](SERIES-ASSEMBLY.md) combines integrality including the level prime, termwise differentiation, the imaginary-axis expansion and a largest-prime-factor split. Lean derives the two list comparisons from the prime traces. Python independently reconstructs all 5,000 pairs at caps 71, 877 and 881. Only the last passes all nine tests. The aggregate audit now covers 346 declarations.
+
 [Two signed lists](BSDHornerEnvelope.lean) control values and slopes of a single polynomial. The [two-ordinate bound](BSDTraceEnvelope.lean) includes characteristic two. The [numerical comparison](PRIME-ENVELOPES.md) uses 152 primes and independent packed point counts. A separate [model theorem](BSDPhaseResolution.lean) distinguishes a finite observation limit from a threshold crossed infinitely often. Concrete score inputs and the analytic identification of that model remain outside the formal results.
 
 ## 2026-12-14 · Corrected grids and nine real windows
@@ -37,7 +39,7 @@ Solid arrows show the order of work on `11a1`. The dotted arrows show research d
 
 ## 2026-12-13 · Two crossings and the missing second derivative
 
-[The general reflection bound](BSDFrickeFiniteSigns.lean) pairs any finite set of cuts. [Five weights](BSDFiveMasses.lean) show why even symmetry and four sign changes can leave an order-two zero. For 501029.a1, [the series reduction](Curve501029A1Series.lean) includes a proved coefficient bound and a uniform 0.001 tail budget. The Python checker covers twelve subintervals. The series identification and finite inequalities remain Lean hypotheses. [Graph, exact statements and remaining work](ORDER-501029.md)
+[The general reflection bound](BSDFrickeFiniteSigns.lean) pairs any finite set of cuts. [Five weights](BSDFiveMasses.lean) show why even symmetry and four sign changes can leave an order-two zero. For 501029.a1, [the series reduction](Curve501029A1Series.lean) includes a proved coefficient bound and a uniform 0.001 tail budget. The Python checker covers twelve subintervals. The [same-form construction](Curve501029A1Assembly.lean) now supplies the series identities under the exact-level hypothesis. The concrete finite inequalities remain open in Lean. [Graph, exact statements and remaining work](ORDER-501029.md)
 
 ## 2026-12-13 · From a prime-level sign to a double-zero test
 

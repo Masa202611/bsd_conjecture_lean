@@ -4,6 +4,10 @@
 
 ![Two symmetric patterns have the same signs but different second moments.](figures/five-masses.svg)
 
+## Can 152 prime counts control 5,000 terms?
+
+[From prime traces to an order bound](SERIES-ASSEMBLY.md) explains how Lean constructs the real series and both coefficient bounds from the same form. The exact-level witness, concrete trace table and nine scores remain inputs. Exact order four also needs two vanishing identities.
+
 ## Three sample corrections and a real interval test
 
 [Compare two curves on the same grid](GRID-APPROXIMATION.md). Lean constructs a fourth difference and proves an arbitrary-order boundary formula. [The lower bound](SCALE-DIFFERENCES.md) needs control at every positive tolerance. The numerical experiment reaches a finite tolerance. On the upper-bound side, nine real interval certificates suffice for the five sign conditions.

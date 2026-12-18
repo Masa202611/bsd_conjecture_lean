@@ -145,8 +145,9 @@ deduction. That failure concerns the certificate alone.
 [Nine real windows](Curve501029A1Windows.lean) imply the five margins in Lean.
 [The grid criterion](BSDGridBounds.lean) packages a corrected grid as a weighted
 approximant given integrability of the target and a bound on the residual.
-The actual finite inputs, their match to the form and the series identities
-remain to be verified in Lean. For the arithmetic route, the point
+[The series construction](SERIES-ASSEMBLY.md) now supplies the identities
+under the exact-level hypothesis. The concrete finite inputs still require
+verification in Lean. For the arithmetic route, the point
 $(5,0)$ and the two good reduction counts 9 and 13 exclude rational
 torsion by prime-to-characteristic injection. The rank-zero implication
 in [Wiles, section 2](https://www.claymath.org/wp-content/uploads/2022/05/birchswin.pdf#page=4)
